@@ -1,16 +1,4 @@
-<html>
-
-<body background="trebuche2.gif">
-<hr><a name="top"><a name="how-to">
-<form>
-<input type="button" value="back"    onClick="history.go(-1)">
-<input type="button" value="forward" onClick="history.go(1)">
-<input type="button" value="bottom"  onClick='document.location="#end"'>
-<input type="button" value="home"    onClick='document.location="edpdb.html"'>
-<input type="button" value="index"   onClick='document.location="edp_ind.html"'>
-</form>
-</a></a>
-
+<a href="start_edpdb"> Start EdPDB			</a>
 <h1> 		How To .... 		</h1>
 <ul>
 <li>Start EdPDB, and Quit
