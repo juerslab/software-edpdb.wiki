@@ -17,21 +17,21 @@ In the  <i>edp_data</i> directory, one can find many macros which can be used
 directly to simplify the work or used as a template to build more sophisticated
 macros. The following are some examples:
 <ul>
-<li>	    <a href="edp_mcr.html#acc_edp">	acc.edp	</a>,
-<li>	    <a href="edp_mcr.html#avb_edp">	avb.edp	</a>,
-	    <a href="edp_mcr.html#sumw_edp">	sumw.edp </a>,
-<li>	    <a href="edp_mcr.html#chi_edp">	chi.edp	</a>,
-	    <a href="edp_mcr.html#set_chi_edp">	set_chi.edp     </a>,
-<li>	    <a href="edp_mcr.html#phipsi_edp">	phipsi.edp	</a>,
-	    <a href="edp_mcr.html#set_phipsi_edp">set_phipsi.edp</a>,
-<li>	    <a href="edp_mcr.html#helix_edp">	find_helices.edp</a>,
-	    <a href="edp_mcr.html#helix_edp">	find_strands.edp</a>,
-<li>	    <a href="edp_mcr.html#homodeling_edp"> homodeling.edp</a>,
-	    <a href="edp_mcr.html#match1ds_edp"> match1ds.edp	</a>,
-<li>	    <a href="edp_mcr.html#match1d_edp">	match1d.edp	</a>,
-	    <a href="edp_mcr.html#match3d_edp">	match3d.edp	</a>,
-	    <a href="edp_mcr.html#matchzn_edp">	matchzn.edp	</a> and
-<li>	    <a href="edp_mcr.html#symmetry_edp">symmetry.edp	</a>.
+<li>	    <a href="edp_mcr#acc_edp">	acc.edp	</a>,
+<li>	    <a href="edp_mcr#avb_edp">	avb.edp	</a>,
+	    <a href="edp_mcr#sumw_edp">	sumw.edp </a>,
+<li>	    <a href="edp_mcr#chi_edp">	chi.edp	</a>,
+	    <a href="edp_mcr#set_chi_edp">	set_chi.edp     </a>,
+<li>	    <a href="edp_mcr#phipsi_edp">	phipsi.edp	</a>,
+	    <a href="edp_mcr#set_phipsi_edp">set_phipsi.edp</a>,
+<li>	    <a href="edp_mcr#helix_edp">	find_helices.edp</a>,
+	    <a href="edp_mcr#helix_edp">	find_strands.edp</a>,
+<li>	    <a href="edp_mcr#homodeling_edp"> homodeling.edp</a>,
+	    <a href="edp_mcr#match1ds_edp"> match1ds.edp	</a>,
+<li>	    <a href="edp_mcr#match1d_edp">	match1d.edp	</a>,
+	    <a href="edp_mcr#match3d_edp">	match3d.edp	</a>,
+	    <a href="edp_mcr#matchzn_edp">	matchzn.edp	</a> and
+<li>	    <a href="edp_mcr#symmetry_edp">symmetry.edp	</a>.
 </ul>
 <p>
   The default file type of a command file is <i>.edp</i>. 
@@ -39,7 +39,7 @@ macros. The following are some examples:
   the <code>QUIT SAVE</code> command may also be modified as a template
   macro file. 
   If one does not have a file in the current directory of an
-  identical name as that in the  <i><a href="edp_m.html#setenv_edp_data">edp_data</a></i> directory, the examples 
+  identical name as that in the  <i><a href="edp_m#setenv_edp_data">edp_data</a></i> directory, the examples 
   shown in this page can be used directly.&nbsp;
 <p>To list available macros in the default directory, (in unix) type
 <pre>  system ls $(edp_data)</pre>

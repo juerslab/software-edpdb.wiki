@@ -14,12 +14,12 @@
 
 <h1>  	Miscellaneous		</h1>
 Available commands:<ul>
-<li>	    <a href="edp_m.html#comment">	comment	</a>,
-<li>	    <a href="edp_m.html#clear">	CLEAR	</a>,
-<li>	    <a href="edp_m.html#file">	FILE	</a>,
-<li>	    <a href="edp_m.html#help">	HELP	</a>,
-<li>	    <a href="edp_m.html#setenv">	SETENV	</a> and
-<li>	    <a href="edp_m.html#shdf">	SHDF	</a>.</ul>
+<li>	    <a href="edp_m#comment">	comment	</a>,
+<li>	    <a href="edp_m#clear">	CLEAR	</a>,
+<li>	    <a href="edp_m#file">	FILE	</a>,
+<li>	    <a href="edp_m#help">	HELP	</a>,
+<li>	    <a href="edp_m#setenv">	SETENV	</a> and
+<li>	    <a href="edp_m#shdf">	SHDF	</a>.</ul>
 <p>
       This type of command is designed to make EdPDB more
   user-friendly and/or to provide the user with help when needed.
@@ -50,15 +50,15 @@ Available commands:<ul>
       other is called commands with comments. <br>
   2)  A comment statement starting with a single
       exclamation mark will be echoed from a macro
-      if the  <a href="edp_m.html#setenv_echo">echo</a> option is set to larger than one (1) 
-      and <a href="edp_m.html#setenv_vb">verbose</a> is larger than zero (0). <br>
+      if the  <a href="edp_m#setenv_echo">echo</a> option is set to larger than one (1) 
+      and <a href="edp_m#setenv_vb">verbose</a> is larger than zero (0). <br>
   3) A comment statement starting with "!!" will never get echoed. <br>
   4) The current version does not support a comment&nbsp; in a piped command.
 
 <p>
   See also: 
-  <a href="edp_m.html#setenv">SETENV</a> and
-  <a href="edp_g.html#command_interpretation">command interpretation</a>
+  <a href="edp_m#setenv">SETENV</a> and
+  <a href="edp_g#command_interpretation">command interpretation</a>
 <p>
 
 <hr><a name="clear">
@@ -108,13 +108,13 @@ Available commands:<ul>
   3)  Using the LOG option, the result that is usually piped to the stdoutput/sys$output will be redirected to a file. <br>
 <p>
   See also:
-  <a href="edp_c.html#access">ACCESS</a>,
-  <a href="edp_c.html#distance">DISTANCE</a>,
-  <a href="edp_m.html#help">HELP</a>,
-  <a href="edp_i.html#read">READ</a>,
-  <a href="edp_m.html#shdf">SHDF</a>,
-  <a href="edp_c.html#sort">SORT</a> and
-  <a href="edp_ctr.html#macro_file">@macro_file</a>
+  <a href="edp_c#access">ACCESS</a>,
+  <a href="edp_c#distance">DISTANCE</a>,
+  <a href="edp_m#help">HELP</a>,
+  <a href="edp_i#read">READ</a>,
+  <a href="edp_m#shdf">SHDF</a>,
+  <a href="edp_c#sort">SORT</a> and
+  <a href="edp_ctr#macro_file">@macro_file</a>
 <p>
    Examples: <br>
   1) List the currently used files.
@@ -160,9 +160,9 @@ List available commands.<p>
 outputs the syntax of a given command.&nbsp;
 <p>
   See also:
-  <a href="edp_m.html#file">FILE</a>,
-  <a href="edp_m.html#setenv">SETENV VERBOSE</a> and
-  <a href="edp_m.html#shdf">SHDF</a>
+  <a href="edp_m#file">FILE</a>,
+  <a href="edp_m#setenv">SETENV VERBOSE</a> and
+  <a href="edp_m#shdf">SHDF</a>
 <p>
    Examples: <br>
   1) Get help on the zone command.<br><pre>
@@ -196,19 +196,19 @@ outputs the syntax of a given command.&nbsp;
   The fourth one restores the saved value(s).
 <p>
   Available variables include the following: <ul>
-<li>  <a href="edp_m.html#setenv_delimiter">DELIMITER 	</a>, 
-<li>  <a href="edp_m.html#setenv_echo"> 	ECHO 		</a>, 
-<li>  <a href="edp_m.html#setenv_edp_data"> 	EDP_DATA	</a>, 
-<li>  <a href="edp_m.html#setenv_inter"> 	INTERACTIVE	</a>, 
-<li>  <a href="edp_m.html#setenv_maxerr">   	MAXERR          </a>, 
-<li>  <a href="edp_m.html#prompt">   		PROMPT          </a>, 
-<li>  <a href="edp_m.html#setenv_tl"> 		TOLOWER		</a>, 
-<li>  <a href="edp_m.html#setenv_vb"> 		VERBOSE		</a>, 
-<li>  <a href="edp_m.html#setenv_wildcard"> 	WILDCARD	</a> and
-<li>  <a href="edp_m.html#setenv_ws"> 		WINDOW_SIZE 	</a>.</ul>
+<li>  <a href="edp_m#setenv_delimiter">DELIMITER 	</a>, 
+<li>  <a href="edp_m#setenv_echo"> 	ECHO 		</a>, 
+<li>  <a href="edp_m#setenv_edp_data"> 	EDP_DATA	</a>, 
+<li>  <a href="edp_m#setenv_inter"> 	INTERACTIVE	</a>, 
+<li>  <a href="edp_m#setenv_maxerr">   	MAXERR          </a>, 
+<li>  <a href="edp_m#prompt">   		PROMPT          </a>, 
+<li>  <a href="edp_m#setenv_tl"> 		TOLOWER		</a>, 
+<li>  <a href="edp_m#setenv_vb"> 		VERBOSE		</a>, 
+<li>  <a href="edp_m#setenv_wildcard"> 	WILDCARD	</a> and
+<li>  <a href="edp_m#setenv_ws"> 		WINDOW_SIZE 	</a>.</ul>
 <p>
   See also:
-  <a href="edp_e.html#set">SET</a> and
+  <a href="edp_e#set">SET</a> and
   <a href="edp_d.html">defining</a>.
 
 
@@ -302,7 +302,7 @@ terminal, useful for testing commands.
   predefined directory ($edp_data/ in unix), if it can not be found in the
   user's current directory. However, a user may change back and
   forth between the program-default and one's own default directory
-  using this edp_data option. A <a href="edp_ctr.html#parameter">variable</a>
+  using this edp_data option. A <a href="edp_ctr#parameter">variable</a>
    named <i>edp_data</i> is automatically
 defined too.&nbsp;
 <p>
@@ -389,10 +389,10 @@ defined too.&nbsp;
       the number of errors becomes greater than <i>max_err</i>. The
       default option is QUIT. <br>
   4)  To prevent an infinite loop in a macro, the number of accumulated errors
-      increases by one whenever a <a href="edp_ctr.html#rewind">REWIND</a> 
-      <a href="edp_ctr.html#goto">GOTO</a> 
+      increases by one whenever a <a href="edp_ctr#rewind">REWIND</a> 
+      <a href="edp_ctr#goto">GOTO</a> 
       command (with blank option) is issued. <br>
-  5)  To prevent infinite <a href="edp_d.html#alias">ALIAS</a>
+  5)  To prevent infinite <a href="edp_d#alias">ALIAS</a>
       substitutions, the number of errors
       increases by one for each substitution. <br>
 <p>
@@ -491,7 +491,7 @@ defined too.&nbsp;
  <p>
   Examples: <br>
   1) List detailed results of a 
-  <a href="edp_c.html#match3d">MATCH3D</a> calculation.
+  <a href="edp_c#match3d">MATCH3D</a> calculation.
 <pre>
       setenv verbose 6
       match3d a 4 4.0 
@@ -575,8 +575,8 @@ value from the system directly, this option is not used.
   will display the corresponding definition too.
 <p>
   See also: 
-  <a href="edp_m.html#file">FILE</a> and
-  <a href="edp_m.html#setenv">SETENV</a>
+  <a href="edp_m#file">FILE</a> and
+  <a href="edp_m#setenv">SETENV</a>
 <p>
    Examples: <br>
   1) To show the status of the ON/OFF switch

@@ -14,10 +14,10 @@
 
 <h1>     	Definition		</h1>
 Available commands:<ul>
-<li>	    <a href="edp_d.html#alias">		ALIAS</a>,
-<li>	    <a href="edp_d.html#cell">		CELL</a>,
-<li>	    <a href="edp_d.html#define">	DEFINE</a> and
-<li>	    <a href="edp_d.html#symmetry">	SYMMETRY</a>.</ul>
+<li>	    <a href="edp_d#alias">		ALIAS</a>,
+<li>	    <a href="edp_d#cell">		CELL</a>,
+<li>	    <a href="edp_d#define">	DEFINE</a> and
+<li>	    <a href="edp_d#symmetry">	SYMMETRY</a>.</ul>
 <p>
       One philosophy of EdPDB is that the user should be allowed
   to teach the program what to do, and EdPDB provides the
@@ -72,7 +72,7 @@ Available commands:<ul>
       each UDK substitution increases the number of accumulated
       errors by one. Error message will be given if the number of
       error exceeds 
-	    <a href="edp_m.html#setenv_maxerr"><i>maxerr</i></a>. <br>
+	    <a href="edp_m#setenv_maxerr"><i>maxerr</i></a>. <br>
   5)  Since a UDK has higher priority, it may prohibit the function
       of some built-in commands. For example, a user-defined
       keyword <code>cake</code> will deactivate built-in EdPDB commands C
@@ -81,8 +81,8 @@ Available commands:<ul>
       dollar sign <code>$</code>, to the UDK.  <br>
 <p>
   See also: 
-  <a href="edp_ctr.html#parameter">PARAMETER</a> and
-  <a href="edp_g.html#max_udks">maximum number of user-defined keywords</a>
+  <a href="edp_ctr#parameter">PARAMETER</a> and
+  <a href="edp_g#max_udks">maximum number of user-defined keywords</a>
 
 <p>
   Examples: <br>
@@ -139,8 +139,8 @@ Available commands:<ul>
       will be used, if they exist. <br>
 <p>
   See also:
-  <a href="edp_c.html#rtn">RTN</a> and
-  <a href="edp_d.html#symmetry">SYMMETRY</a>
+  <a href="edp_c#rtn">RTN</a> and
+  <a href="edp_d#symmetry">SYMMETRY</a>
 <p>
   Convention# <br>
       The convention number is an integer between 1 and 8.
@@ -234,10 +234,10 @@ Available commands:<ul>
       99.0. <br>
 <p>
   See also:
-  <a href="edp_c.html#ab">AB</a>,
-  <a href="edp_d.html#dfabc">DEFINE ABC</a>,
-  <a href="edp_d.html#dfabcd">DEFINE ABCD</a> and
-  <a href="edp_c.html#distance">DISTANCE</a>.
+  <a href="edp_c#ab">AB</a>,
+  <a href="edp_d#dfabc">DEFINE ABC</a>,
+  <a href="edp_d#dfabcd">DEFINE ABCD</a> and
+  <a href="edp_c#distance">DISTANCE</a>.
 <p>
    Examples: <br>
   1) Define every N, CA atoms in the same residue as a distance
@@ -296,9 +296,9 @@ Available commands:<ul>
       180.0 degrees. <br>
 <p>
   See also:
-  <a href="edp_c.html#abc">ABC</a>,
-  <a href="edp_d.html#dfab">DEFINE AB</a> and
-  <a href="edp_d.html#dfabcd">DEFINE ABCD</a>.
+  <a href="edp_c#abc">ABC</a>,
+  <a href="edp_d#dfab">DEFINE AB</a> and
+  <a href="edp_d#dfabcd">DEFINE ABCD</a>.
 <p>
    Examples: <br>
   1) Define every N, CA and CB atoms in the same residue as an
@@ -355,10 +355,10 @@ Available commands:<ul>
       180.0 and 180.0 degrees. <br>
 <p>
   See also:
-  <a href="edp_c.html#abcd">ABCD</a>,
-  <a href="edp_d.html#dfab">DEFINE AB</a>,
-  <a href="edp_d.html#dfabc">DEFINE ABC</a> and 
-  <a href="edp_c.html#rtn">RTN</a>. 
+  <a href="edp_c#abcd">ABCD</a>,
+  <a href="edp_d#dfab">DEFINE AB</a>,
+  <a href="edp_d#dfabc">DEFINE ABC</a> and 
+  <a href="edp_c#rtn">RTN</a>. 
 <p>
    Examples: <br>
   1) Define every N, CA, CB and CG atoms in the same residue as
@@ -403,7 +403,7 @@ Available commands:<ul>
 <p>
   Note: <br>
   1)  The <i>atom_w</i> etc. are atom names (eg. Ca, OG). A 
-      <a href="edp_m.html#setenv_wildcard">wildcard</a> at the end of 
+      <a href="edp_m#setenv_wildcard">wildcard</a> at the end of 
       an atom name is acceptable. <br>
   2)  Rw and Rz are either <i>X</i> or <i>Y</i>, indicating whether the
       <i>atom_w</i> or <i>atom_z</i> is registered relative to <i>atom_x</i> or
@@ -430,10 +430,10 @@ Available commands:<ul>
       default is zero. <br>
 <p>
   See also:
-  <a href="edp_c.html#bridge">BRIDGE</a>,
-  <a href="edp_d.html#dfab">DEFINE AB</a>,
-  <a href="edp_d.html#dfabc">DEFINE ABC</a> and
-  <a href="edp_d.html#dfabcd">DEFINE ABCD</a>
+  <a href="edp_c#bridge">BRIDGE</a>,
+  <a href="edp_d#dfab">DEFINE AB</a>,
+  <a href="edp_d#dfabc">DEFINE ABC</a> and
+  <a href="edp_d#dfabcd">DEFINE ABCD</a>
 <p>
    Examples: <br>
   1) Define a bridge of disulfide bond, and list out all the bridges.
@@ -484,11 +484,11 @@ Available commands:<ul>
     The first form display the current Ca definition.
 <p>
   See also:
-  <a href="edp_c.html#avb">AVB</a>,
-  <a href="edp_s.html#ca">CA</a>,
-  <a href="edp_d.html#dfmain">DEFINE MAIN</a>,
-  <a href="edp_c.html#rmsw">RMSW</a> and
-  <a href="edp_c.html#sumw">SUMW</a>
+  <a href="edp_c#avb">AVB</a>,
+  <a href="edp_s#ca">CA</a>,
+  <a href="edp_d#dfmain">DEFINE MAIN</a>,
+  <a href="edp_c#rmsw">RMSW</a> and
+  <a href="edp_c#sumw">SUMW</a>
 <p>
    Examples: <br>
   1) Define the O5' atom as <i>CA</i> for a DNA molecule.
@@ -543,7 +543,7 @@ Available commands:<ul>
       zeros. <br>
 <p>
   See also: 
-  <a href="edp_c.html#newxyz">NEWXYZ</a>
+  <a href="edp_c#newxyz">NEWXYZ</a>
 <p>
    Examples:  <br>
   1) Define the rule of creating a Tyr from a Phe, ie. the rule of
@@ -591,10 +591,10 @@ Available commands:<ul>
     The first form shows the current main chain definition.
 <p>
   See also:
-  <a href="edp_d.html#dfca">DEFINE CA</a>,
-  <a href="edp_s.html#main">MAIN</a>,
-  <a href="edp_s.html#side">SIDE</a> and
-  <a href="edp_g.html#max_m">maximum number of atoms defined as main chain atoms</a>.
+  <a href="edp_d#dfca">DEFINE CA</a>,
+  <a href="edp_s#main">MAIN</a>,
+  <a href="edp_s#side">SIDE</a> and
+  <a href="edp_g#max_m">maximum number of atoms defined as main chain atoms</a>.
 
 <p>
    Examples: <br>
@@ -640,9 +640,9 @@ Available commands:<ul>
       definition read from the <i>pdbstd.dat</i> file. <br>
 <p>
   See also:
-  <a href="edp_m.html#file">FILE</a>,
-  <a href="edp_i.html#sequence">SEQUENCE</a> and
-  <a href="edp_c.html#sort">SORT</a>
+  <a href="edp_m#file">FILE</a>,
+  <a href="edp_i#sequence">SEQUENCE</a> and
+  <a href="edp_c#sort">SORT</a>
 <p>
    Examples: <br>
   1) Define residue ALA. In the following example, the <i>ala</i> is the
@@ -712,14 +712,14 @@ Available commands:<ul>
   operators. The symmetry information is accumulated with each
   input symmetry card. In addition to the 'INITIALIZE' option, 
   a CELL command also initializes the symmetry information. <br>
-  3) Normally, the return <a href="edp_g.html#status"> status </a> 
+  3) Normally, the return <a href="edp_g#status"> status </a> 
   will be set to the number of symmetry operators. 
 <p>
   See also: 
-  <a href="edp_d.html#cell">CELL</a>, 
-  <a href="edp_c.html#sdist">SDISTANCE</a>,
-  <a href="edp_c.html#movecenter">MOVECENTER</a> and 
-  <a href="edp_c.html#polar">POLAR</a>.
+  <a href="edp_d#cell">CELL</a>, 
+  <a href="edp_c#sdist">SDISTANCE</a>,
+  <a href="edp_c#movecenter">MOVECENTER</a> and 
+  <a href="edp_c#polar">POLAR</a>.
 <p>
    Examples: <br>
   1) Input the symmetry operators of space group P3(2)21. Each

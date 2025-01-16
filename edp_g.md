@@ -15,13 +15,13 @@
 <h1>      	Glossary		</h1>
 Available commands:
 <ul>
-	<li> <a href="edp_g.html#pn">	$(Pn)	</a>,
-	<li> <a href="edp_g.html#command_interpretation">	command interpretation	</a>,
-	<li> <a href="edp_g.html#display"> display/internal	</a>,
-	<li> <a href="edp_ctr.html#pipe"> pipe	</a>,
-        <li> <a href="edp_g.html#special_characters"> 	Special characters </a>,
-        <li> <a href="edp_g.html#status"> 	status </a>,
-	<li> <a href="edp_g.html#array_dimensions">	array dimensions </a>.
+	<li> <a href="edp_g#pn">	$(Pn)	</a>,
+	<li> <a href="edp_g#command_interpretation">	command interpretation	</a>,
+	<li> <a href="edp_g#display"> display/internal	</a>,
+	<li> <a href="edp_ctr#pipe"> pipe	</a>,
+        <li> <a href="edp_g#special_characters"> 	Special characters </a>,
+        <li> <a href="edp_g#status"> 	status </a>,
+	<li> <a href="edp_g#array_dimensions">	array dimensions </a>.
 </ul>
 
 <hr><a name="pn">
@@ -44,7 +44,7 @@ Available commands:
 <p>
       One predefined parameter, <i>file1</i>, is initially defined to be
   the name of the (1st) PDB file input to EdPDB. Other parameters can be
-  defined with the <a href="edp_ctr.html#parameter">PARAMETER</a> command.
+  defined with the <a href="edp_ctr#parameter">PARAMETER</a> command.
 <p>
       On the terminal, one can see how the $(parameter) is substituted with
   the real parameter within a macro. A comma following a space
@@ -53,8 +53,8 @@ Available commands:
   of single quotation marks (' ') is considered as a single parameter.
 <p>
   See also: 
-  <a href="edp_ctr.html#parameter">PARAMETER</a> and
-  <a href="edp_ctr.html#macro_file">@macro_file</a>
+  <a href="edp_ctr#parameter">PARAMETER</a> and
+  <a href="edp_ctr#macro_file">@macro_file</a>
 <p>
    Examples: <br>
   1) The following commands form a macro file. It can be used to
@@ -88,7 +88,7 @@ Available commands:
 <h2>  command interpretation  </h2>
   1)  An input command is first converted into lower case
       text string, unless the environmental parameter 
-	<a href="edp_m.html#setenv_tl">tolower</a> has
+	<a href="edp_m#setenv_tl">tolower</a> has
       been set to off explicitly by the user.
 <p>
   2)  The <a href="#pn">$(Pn)</a> is
@@ -98,22 +98,22 @@ Available commands:
       not use cross reference among the $(P1) ... $(P8).
 <p>
   3)  For each input line, the command input is terminated by the
-      first occurred <a href="edp_m.html#comment">
+      first occurred <a href="edp_m#comment">
          the exclamation mark (!)</a> or end_of_line. 
       It is then searched for the first command if 
-      <a href="edp_ctr.html#pipe">pipe</a> separator(s) 
+      <a href="edp_ctr#pipe">pipe</a> separator(s) 
       (ie. |  or ;  ) exists.
 <p>
   4)  The leading keyword is checked against the user-defined
       keyword list, followed by 
-	  <a href="edp_d.html#alias">keyword-alias</a> 
+	  <a href="edp_d#alias">keyword-alias</a> 
 	substitution if proper.
       This step is repeated until the first keyword is not in the list of
       user-defined keywords. 
 <p>
   5)  It is checked whether a 
-	<a href="edp_ctr.html#macro_file">macro file</a> is to be called. If yes, 
-	  <a href="edp_g.html#pn">$(Pn)</a> 
+	<a href="edp_ctr#macro_file">macro file</a> is to be called. If yes, 
+	  <a href="edp_g#pn">$(Pn)</a> 
       parameters may be defined using the input that follows the macro
       file name. Then the macro file is opened, and the command
       interpretation finishes. If the answer is no, it continues.
@@ -159,10 +159,10 @@ Available commands:
 
 <h2>  {subcommand}   </h2>
   This function is replaced by the 
-  <a href="edp_ctr.html#pipe"> pipe </a> mechanism now. 
+  <a href="edp_ctr#pipe"> pipe </a> mechanism now. 
 <p>
   See also: 
-  <a href="edp_s.html#group">GROUP</a>
+  <a href="edp_s#group">GROUP</a>
 <p>
    Examples: <br>
   1) Select Ca atoms of Gly residue.
@@ -206,40 +206,40 @@ Available commands:
   @ <br>           executing a macro file.
 <p>
   : <br>           define a single character symbol for a residue (see
-                   <a href="edp_d.html#dfres">DFRES</a>
+                   <a href="edp_d#dfres">DFRES</a>
 		   ); define a 
-		   <a href="edp_ctr.html#label_statement">label statement</a>.
+		   <a href="edp_ctr#label_statement">label statement</a>.
 <p>
-  ' <br>          <a href="edp_m.html#setenv_delimiter">delimiter</a> of an input token.
+  ' <br>          <a href="edp_m#setenv_delimiter">delimiter</a> of an input token.
 <p>
   &lt and &gt  <br>    less than and greater than in   
-		  <a href="edp_s.html#xcoor">X,Y,Z</a>,
-		  <a href="edp_s.html#wfactor">W</a> and
-		  <a href="edp_s.html#bfactor">B</a> commands.
+		  <a href="edp_s#xcoor">X,Y,Z</a>,
+		  <a href="edp_s#wfactor">W</a> and
+		  <a href="edp_s#bfactor">B</a> commands.
 <p>
   ; <br>        a semicolon at the end of a command separates it from the next one in a 
   multiple-command line. It can be, in most cases, interpreted as logical OR. 
 <p>
-  | <br>        used as a part of the <a href="edp_ctr.html#pipe">pipe</a> 
+  | <br>        used as a part of the <a href="edp_ctr#pipe">pipe</a> 
 		mechanism.
 <p>
-  { } <br>        used as a part of the <a href="edp_ctr.html#pipe">pipe</a> 
+  { } <br>        used as a part of the <a href="edp_ctr#pipe">pipe</a> 
 		mechanism.
 <p>
-  =   <br>        define <a href="edp_ctr.html#parameter">PARAMETER</a>.
+  =   <br>        define <a href="edp_ctr#parameter">PARAMETER</a>.
 <p>
-  :=  <br>        assignment (define <a href="edp_d.html#alias">ALIAS</a>).
+  :=  <br>        assignment (define <a href="edp_d#alias">ALIAS</a>).
 <p>
   * and %  <br>   wildcard in the selection command 
-			<a href="edp_s.html#atom">ATOM</a>.
+			<a href="edp_s#atom">ATOM</a>.
 <p>
-  ! <br>    start   <a href="edp_m.html#comment">comment</a>.
+  ! <br>    start   <a href="edp_m#comment">comment</a>.
 <p>
-  $(...)  <br>    virtual <a href="edp_ctr.html#parameter">parameter</a>.
+  $(...)  <br>    virtual <a href="edp_ctr#parameter">parameter</a>.
 <p>
   -   <br>        a hyphen, short cuts for ` TO ' in the zone
               information; used as a decrement sign in a
-              <a href="edp_ctr.html#parameter">PARAMETER</a> command.
+              <a href="edp_ctr#parameter">PARAMETER</a> command.
 <p>
   +  <br>     used as an incremental sign in a
               PARAMETER command; used in a relative or a
@@ -247,14 +247,14 @@ Available commands:
 <p>
   _  <br>     an underscore. It is used to replace a space, eg. within
               an atom name or in a complex zone definition. In a
-                <a href="edp_i.html#read">READ</a>
+                <a href="edp_i#read">READ</a>
 		statement, in the position of a chain name, an
               underscore deactivates the corresponding chain name
               substitution.
 <p>
-  ^ <br>      logical NOT in <a href="edp_s.html#pattern">pattern</a> searches.
+  ^ <br>      logical NOT in <a href="edp_s#pattern">pattern</a> searches.
 <p>
-  [  ] <br>     delimiters in <a href="edp_s.html#pattern">pattern</a> searches.
+  [  ] <br>     delimiters in <a href="edp_s#pattern">pattern</a> searches.
 <p>
   ??? <br> help (show the syntax of a given command).
 

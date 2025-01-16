@@ -20,12 +20,12 @@
   used for geometry calculations).
 <p>
 Available commands:<ul>
-<li>	    <a href="edp_e.html#blank">	BLANK 	</a>,
-<li>	    <a href="edp_e.html#copy">	COPY	</a>,
-<li>	    <a href="edp_e.html#permute">	PERMUTE	</a>,
-<li>	    <a href="edp_e.html#set">	SET	</a>,
-<li>	    <a href="edp_e.html#switchwb"> SWITCHWB</a> and
-<li>	    <a href="edp_e.html#update">	UPDATE	</a>.</ul>
+<li>	    <a href="edp_e#blank">	BLANK 	</a>,
+<li>	    <a href="edp_e#copy">	COPY	</a>,
+<li>	    <a href="edp_e#permute">	PERMUTE	</a>,
+<li>	    <a href="edp_e#set">	SET	</a>,
+<li>	    <a href="edp_e#switchwb"> SWITCHWB</a> and
+<li>	    <a href="edp_e#update">	UPDATE	</a>.</ul>
 
 
 <hr><a name="blank">
@@ -72,13 +72,13 @@ Available commands:<ul>
       COPY <i>group_name</i> (X,Y,Z,W,B) <br>
       COPY <i>group_name</i> T [<i>i0</i> [<i>i1</i>]]<br>
 <p>
-Output <a href="edp_ctr.html#parameter">Status</a>:
+Output <a href="edp_ctr#parameter">Status</a>:
 -1, error; >=0, # of records copies.
 <p>
   Also see: 
-<a href="edp_e.html#permute">	PERMUTE	</a>,
-<a href="edp_e.html#set">	SET	</a> and 
-<a href="edp_e.html#update">	UPDATE	</a>.
+<a href="edp_e#permute">	PERMUTE	</a>,
+<a href="edp_e#set">	SET	</a> and 
+<a href="edp_e#update">	UPDATE	</a>.
 <p>
   Examples:<br>
   1) Copy XYZ, W and B fields from residue A99 to B99.
@@ -176,14 +176,14 @@ number. <br>
 <p>
  
   Available field_names include the following: <ul>
-<li>  <a href="edp_e.html#seta">	ATOM 	</a>, 
-<li>  <a href="edp_e.html#setb"> 	B</a>, 
-<li>  <a href="edp_e.html#setc"> 	CHAIN	</a>, 
-<li>  <a href="edp_e.html#sete"> 	ENTRY	</a>, 
-<li>  <a href="edp_e.html#seti">   	ID </a>, 
-<li>  <a href="edp_e.html#setr">   	RESIDUE </a>, 
-<li>  <a href="edp_e.html#sett">   	TEXT </a> and
-<li>  <a href="edp_e.html#setw"> 	WEIGHT</a>.</ul>
+<li>  <a href="edp_e#seta">	ATOM 	</a>, 
+<li>  <a href="edp_e#setb"> 	B</a>, 
+<li>  <a href="edp_e#setc"> 	CHAIN	</a>, 
+<li>  <a href="edp_e#sete"> 	ENTRY	</a>, 
+<li>  <a href="edp_e#seti">   	ID </a>, 
+<li>  <a href="edp_e#setr">   	RESIDUE </a>, 
+<li>  <a href="edp_e#sett">   	TEXT </a> and
+<li>  <a href="edp_e#setw"> 	WEIGHT</a>.</ul>
 <p>
   See also:
 
@@ -239,7 +239,7 @@ number. <br>
       <code>-99.0 &lt b  &lt 999.0</code>. <br>
 <p>
   Also see: 
-  <a href="edp_c.html#avb">AVB</a> 
+  <a href="edp_c#avb">AVB</a> 
 <p>
    Examples: <br>
   1) Set the B factors of the ON atoms to 25.0
@@ -284,7 +284,7 @@ number. <br>
       the displayed text string. <br>
 <p>
   See also: 
-   <a href="edp_e.html#seti">SETI</a>
+   <a href="edp_e#seti">SETI</a>
 <p>
    Examples: <br>
   1) Set the chain name of the ON atoms to <i>A</i>
@@ -320,7 +320,7 @@ number. <br>
       SET ENTRY
 <p>
   See also: 
-    <a href="edp_c.html#sort">SORT</a>
+    <a href="edp_c#sort">SORT</a>
 <p>
    Examples: <br>
   1) Reset the entry number after relabeling the atoms.
@@ -369,7 +369,7 @@ number. <br>
       and increased by <i>incr_#</i>.  <br>
 <p>
   See also: 
-  <a href="edp_e.html#setc">SETC</a>
+  <a href="edp_e#setc">SETC</a>
 <p>
    Examples: <br>
   1) Some programs punch out PDB files in which the chain name
@@ -443,9 +443,9 @@ number. <br>
   numbers of the region where the <i>text_string</i> is to be written.
 <p>
   See also:
-  <a href="edp_e.html#permute">PERMUTE</a>,
-  <a href="edp_s.html#text">TEXT</a>, and
-  <a href="edp_e.html#update">UPDATE</a>
+  <a href="edp_e#permute">PERMUTE</a>,
+  <a href="edp_s#text">TEXT</a>, and
+  <a href="edp_e#update">UPDATE</a>
 <p>
    Examples: <br>
   1) Set the atom name of the ON atoms to <i>OH</i>.
@@ -497,10 +497,10 @@ number. <br>
       value. <br>
 <p>
   See also:
-  <a href="edp_c.html#access">ACCESS</a>,
-  <a href="edp_c.html#axis">AXIS</a>,
-  <a href="edp_c.html#distance">DISTANCE</a> and
-  <a href="edp_e.html#switchwb">SWITCHWB</a>
+  <a href="edp_c#access">ACCESS</a>,
+  <a href="edp_c#axis">AXIS</a>,
+  <a href="edp_c#distance">DISTANCE</a> and
+  <a href="edp_e#switchwb">SWITCHWB</a>
 <p>
    Examples: <br>
   1) Set the occupancy of the ON atoms to 0.5
@@ -579,10 +579,10 @@ number. <br>
       SWITCHWB
 <p>
   See also:
-  <a href="edp_c.html#avb">AVB</a>,
-  <a href="edp_c.html#rmsw">RMSW</a>,
-  <a href="edp_e.html#setw">SETW</a> and
-  <a href="edp_c.html#sumw">SUMW</a>
+  <a href="edp_c#avb">AVB</a>,
+  <a href="edp_c#rmsw">RMSW</a>,
+  <a href="edp_e#setw">SETW</a> and
+  <a href="edp_c#sumw">SUMW</a>
 <p>
    Examples: <br>
   1) Switch the B and W columns.
@@ -619,11 +619,11 @@ number. <br>
        <i>fortran_format</i> [<i>jump_after_string</i>]<br>
 <p>
   See also:
-  <a href="edp_e.html#sett">SETT</a> and
-  <a href="edp_e.html#setw">SETW</a>
+  <a href="edp_e#sett">SETT</a> and
+  <a href="edp_e#setw">SETW</a>
 <p>
    Examples: <br>
-  1) convert <a href="edp_g.html#display">displayed</a>
+  1) convert <a href="edp_g#display">displayed</a>
    text into internal data.
 <pre>
       update

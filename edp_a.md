@@ -75,7 +75,7 @@ file of the Mac OSX</a> package (version 06a)
 <p>070502<br>
 Fix a bug in MOVECENTER, which affects the window version and maybe others.</p>
 <p>060525<br>
-Add <a href="edp_c.html#dock">DOCK</a> command to measure 
+Add <a href="edp_c#dock">DOCK</a> command to measure 
 the negative curvature of a protein surface.</p>
 <p>060428<br>
 It seems that the compilor on SuSe operating system does not like 
@@ -83,10 +83,10 @@ the "unknown" parameter in an "open" statment.  </p>
 <p>060420<br>
 Start version 06a. </p>
 <p>050304<br>
-Add MORPH option to <a href="edp_c.html#diff">DIFF</a>. </p>
+Add MORPH option to <a href="edp_c#diff">DIFF</a>. </p>
 <p>050301<br>
-Modify <a href="edp_e.html#update">UPDATE</a> 
-so that <a href="edp_g.html#display">displayed</a>
+Modify <a href="edp_e#update">UPDATE</a> 
+so that <a href="edp_g#display">displayed</a>
 text in the X,Y,Z, W, B fields can be converted
 into internal data.</p>
 <p>040827<br>
@@ -94,14 +94,14 @@ The v03c version has a bug which may affects the display of atom records
 if the input records do not contain extra column beyond the B-factor field.   
 </p>
 <p>040408<br>
-Added <a href="edp_ctr.html#parameter">in-line parameter</a>. Good for repeating
+Added <a href="edp_ctr#parameter">in-line parameter</a>. Good for repeating
 similar input lines.      
 </p>
 <p>040401<br>
 Fixed a bug that may affect command interpretation when tab(s) included.     
 </p>
 <p>031230<br>
-Modified <a href="edp_s.html#match">MATCH</a> command such that it can now
+Modified <a href="edp_s#match">MATCH</a> command such that it can now
 match records based on selected text ('atom-names' remains as the default).     
 </p>
 <p>031125<br>
@@ -113,10 +113,10 @@ Started version 03c.
 Starting from this version, the text of a PDB coordinate records (ATOM and HETA)
 are read as a 72-character text string (i.e. 1-72), 
 instead of a 47-character text string (i.e. 8-54).
-Added <a href="edp_i.html#remark">REMARK</a> command.     
+Added <a href="edp_i#remark">REMARK</a> command.     
 </p>
 <p>030829<br>
-Add <a href="edp_c.html#eigen"> 
+Add <a href="edp_c#eigen"> 
 EIGEN</a> command.
 </p>
 <p>030709<br>
@@ -127,37 +127,37 @@ will be set to 20. </p>
 Fixed a bug affecting macro (.edp) file) reading. It affected version 03B.</p>
 <p>030430<br>
 Added commands 
-<a href="edp_c.html#pdist">	PDIST</a>, 
-<a href="edp_c.html#poverlay">	POVERLAY</a>, 
-<a href="edp_c.html#pclique">	PCLIQUE</a>, 
-<a href="edp_c.html#pdoit">	PDOIT</a>, 
-<a href="edp_c.html#psdist">	PSDIST</a>, and
-<a href="edp_c.html#sclique">	SCLIQUE</a>.  
+<a href="edp_c#pdist">	PDIST</a>, 
+<a href="edp_c#poverlay">	POVERLAY</a>, 
+<a href="edp_c#pclique">	PCLIQUE</a>, 
+<a href="edp_c#pdoit">	PDOIT</a>, 
+<a href="edp_c#psdist">	PSDIST</a>, and
+<a href="edp_c#sclique">	SCLIQUE</a>.  
 Modified
-<a href="edp_c.html#mw">MW</a>. 
+<a href="edp_c#mw">MW</a>. 
  
 </p>
 <p>030317<br>
 Start version 03B, returning to Fortran 77 for protability</p>
 <p>030228<br>
-Added 'X,Y,Z,W,B,T' option to the <a href="edp_e.html#copy">COPY</a> 
+Added 'X,Y,Z,W,B,T' option to the <a href="edp_e#copy">COPY</a> 
 command.<br>
-Fixed a bug in the <a href="edp_e.html#sete">SET ENTRY</a> command, which may
+Fixed a bug in the <a href="edp_e#sete">SET ENTRY</a> command, which may
 cause misbehaving under unix and window.</p>
 <p>030128<br>
-Added  <a href="edp_c.html#doit">DOIT</a>  command,
+Added  <a href="edp_c#doit">DOIT</a>  command,
 which is a combination of ANALYSIS, DIST, AB, ABC, ABCD and BRIDGE.<br>
-Added 'initialize' option to the <a href="edp_d.html#symmetry">SYMMETRY</a> 
+Added 'initialize' option to the <a href="edp_d#symmetry">SYMMETRY</a> 
 command.<br>
 <p>021230<br>
-Modify   <a href="edp_c.html#bridge">BRIDGE</a> 
+Modify   <a href="edp_c#bridge">BRIDGE</a> 
 so that one can simultaneousely save atoms from different groups 
 (i.e. w,x,y or z) which meet the calculation criterion. </p>
 <p>021221<br>
 Start the version 03A.<br>
-Modified <a href="edp_e.html#sett"> SET TEXT</a> (SETT) 
+Modified <a href="edp_e#sett"> SET TEXT</a> (SETT) 
 so that it is now consistent with the command
-<a href="edp_s.html#text">TEXT</a>.
+<a href="edp_s#text">TEXT</a>.
 Fixed a bug in SET TEXT (which did not affect SETT).</p>
 <p>021220<br>
 Fixed a bug in ACCESS, which affect <b>buried</b> solvent accessible surface

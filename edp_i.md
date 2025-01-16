@@ -14,14 +14,14 @@
 
 <h1>  	Input/output		</h1>
 Available commands:<ul>
-<li>	    <a href="edp_i.html#append">	APPEND 	</a>,
-<li>	    <a href="edp_i.html#exit">		EXIT	</a>,
-<li>	    <a href="edp_i.html#list">		LIST	</a>,
-<li>	    <a href="edp_i.html#read">		READ 	</a>,
-<li>	    <a href="edp_i.html#remark">	REMARK 	</a>,
-<li>	    <a href="edp_i.html#seq2pdb">	SEQ2PDB	</a>, 
-<li>	    <a href="edp_i.html#sequence">	SEQUENCE</a>, and
-<li>	    <a href="edp_i.html#write">		WRITE	</a>. 
+<li>	    <a href="edp_i#append">	APPEND 	</a>,
+<li>	    <a href="edp_i#exit">		EXIT	</a>,
+<li>	    <a href="edp_i#list">		LIST	</a>,
+<li>	    <a href="edp_i#read">		READ 	</a>,
+<li>	    <a href="edp_i#remark">	REMARK 	</a>,
+<li>	    <a href="edp_i#seq2pdb">	SEQ2PDB	</a>, 
+<li>	    <a href="edp_i#sequence">	SEQUENCE</a>, and
+<li>	    <a href="edp_i#write">		WRITE	</a>. 
 </ul>
 <p>
       As an editing program, EdPDB can output the editing result to
@@ -51,7 +51,7 @@ Available commands:<ul>
   written in front of the output records.
 <p> 
   See also:
-  <a href="edp_i.html#write">WRITE</a>
+  <a href="edp_i#write">WRITE</a>
 <p>
    Examples: <br>
   1) Append the current ON atoms to the opened PDB file.
@@ -97,8 +97,8 @@ Available commands:<ul>
       information of the header options. <br>
 <p>
   See also:
-  <a href="edp_ctr.html#quit">QUIT</a> and
-  <a href="edp_i.html#write">WRITE</a>
+  <a href="edp_ctr#quit">QUIT</a> and
+  <a href="edp_i#write">WRITE</a>
 <p>
    Examples: <br>
   1) Write the current ON atoms to a new PDB file, and quit from
@@ -144,8 +144,8 @@ Available commands:<ul>
   2)  The second form lists the currently selected zone(s).
 <p>
   See also:
-  <a href="edp_c.html#sort">SORT</a> and
-  <a href="edp_i.html#write">WRITE</a>
+  <a href="edp_c#sort">SORT</a> and
+  <a href="edp_i#write">WRITE</a>
 <p>
    Examples: <br>
   1) List all the ON atoms.
@@ -206,7 +206,7 @@ Analysis of Protein Sheet Topologies by Graph Theoretical Methods.
   Note: <br>
   1)  The <i>mark</i> is a character string, which will be used to substitute
       the chain names in the input file. (See 
-      <a href="edp_h.html#start_edpdb">Start EdPDB</a> 
+      <a href="edp_h#start_edpdb">Start EdPDB</a> 
       for more information). <br>
   2)  If the INITIALIZE option is used, the original records stored in
       the program will be overwritten. Otherwise, the new records
@@ -215,8 +215,8 @@ Analysis of Protein Sheet Topologies by Graph Theoretical Methods.
       with the RESET command. <br>
 <p>
   See also:
-  <a href="edp_ctr.html#reset">RESET</a> and
-  <a href="edp_h.html#start_edpdb">Start EdPDB</a> 
+  <a href="edp_ctr#reset">RESET</a> and
+  <a href="edp_h#start_edpdb">Start EdPDB</a> 
 <p>
    Examples: <br>
   1) Read a PDB file, keep the chain name as it is, and overwrite
@@ -254,7 +254,7 @@ Analysis of Protein Sheet Topologies by Graph Theoretical Methods.
   Note: <br>
   1)  <p>
   See also:
-  <a href="edp_i.html#write">WRITE</a>.  
+  <a href="edp_i#write">WRITE</a>.  
 <p>
    Examples: <br>
   1) .
@@ -294,9 +294,9 @@ change is based on the information input from the file <i>pdbstd.dat</i>.
       sequence number of the first residue or '>' plus comments (as in the FASTA format). 
 <p>
   See also:
-  <a href="edp_m.html#file">FILE</a>,
-  <a href="edp_i.html#sequence">SEQUENCE</a> and
-  <a href="edp_s.html#match1d">MATCH1D</a>
+  <a href="edp_m#file">FILE</a>,
+  <a href="edp_i#sequence">SEQUENCE</a> and
+  <a href="edp_s#match1d">MATCH1D</a>
 <p> 
    Examples: <br>
   1) Make a pdb file (aa.pdb) for the sequence file aa.seq.
@@ -338,9 +338,9 @@ change is based on the information input from the file <i>pdbstd.dat</i>.
       of each residues will be output. <br>
 <p>
   See also:
-  <a href="edp_d.html#dfres">DFRES</a>,
-  <a href="edp_m.html#file">FILE</a> and
-  <a href="edp_e.html#setc">SETC</a>
+  <a href="edp_d#dfres">DFRES</a>,
+  <a href="edp_m#file">FILE</a> and
+  <a href="edp_e#setc">SETC</a>
 <p> 
    Examples: <br>
   1) Output the amino acid sequence in the single-letter form.
@@ -416,14 +416,14 @@ if it exists.<br>
       command.  <br>
 <p>
   See also:
-  <a href="edp_i.html#append">APPEND</a>,
-  <a href="edp_d.html#cell">CELL</a>,
-  <a href="edp_ctr.html#close">CLOSE</a>,
-  <a href="edp_c.html#closer">CLOSER</a>,
-  <a href="edp_c.html#sdist">SDISTANCE</a>,
-  <a href="edp_i.html#read">READ</a>,
-  <a href="edp_c.html#shape">SHAPE</a> and
-  <a href="edp_c.html#sort">SORT</a>
+  <a href="edp_i#append">APPEND</a>,
+  <a href="edp_d#cell">CELL</a>,
+  <a href="edp_ctr#close">CLOSE</a>,
+  <a href="edp_c#closer">CLOSER</a>,
+  <a href="edp_c#sdist">SDISTANCE</a>,
+  <a href="edp_i#read">READ</a>,
+  <a href="edp_c#shape">SHAPE</a> and
+  <a href="edp_c#sort">SORT</a>
 <p> 
    Examples: <br>
   1) Output the Ca atoms to a PDB file, eg. called Ca.pdb

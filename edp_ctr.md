@@ -67,11 +67,11 @@ Available commands:<ul>
       of edpdb as a parameter of the -i option. <br>
 <p>
   See also: 
-  <a href="edp_ctr.html#goto">GOTO</a>,
-  <a href="edp_ctr.html#if">IF</a>,
-  <a href="edp_ctr.html#mkfile">MKFILE</a>,
-  <a href="edp_ctr.html#return">RETURN</a> and
-  <a href="edp_m.html#setenv">SETENV</a> 
+  <a href="edp_ctr#goto">GOTO</a>,
+  <a href="edp_ctr#if">IF</a>,
+  <a href="edp_ctr#mkfile">MKFILE</a>,
+  <a href="edp_ctr#return">RETURN</a> and
+  <a href="edp_m#setenv">SETENV</a> 
 
 <p>
    Examples: <br>
@@ -117,8 +117,8 @@ Available commands:<ul>
   Note: It is allowable to close an unopened file.
 <p>
   See also: 
-  <a href="edp_i.html#append">APPEND</a> and
-  <a href="edp_i.html#write">WRITE</a>
+  <a href="edp_i#append">APPEND</a> and
+  <a href="edp_i#write">WRITE</a>
 <p>
    Examples: <br>
   1) Print out the current ON atoms
@@ -153,8 +153,8 @@ Available commands:<ul>
     GOTO command can only used within a macro.
 <p>
   See also: 
-  <a href="edp_ctr.html#label_statement">label_statement:</a> and
-  <a href="edp_g.html#pn">$(parameter)</a>
+  <a href="edp_ctr#label_statement">label_statement:</a> and
+  <a href="edp_g#pn">$(parameter)</a>
 <p>
    Examples: <br>
   1) In a macro, one may have the following structure. The program
@@ -202,13 +202,13 @@ Available commands:<ul>
     -r (a real number), and -i (an integer number). The default is -s.
 <br>
     <i>parameter_name</i> is the name of a parameter which has been defined 
-    with the command <a href="edp_ctr.html#parameter">	PARAMETER </a>.
+    with the command <a href="edp_ctr#parameter">	PARAMETER </a>.
 <br>
     <i>operator</i> is one of the following: == (equal), ^= (not equal),
     &gt= (not less than), and &lt= (not greater than). 
 <p>
   See also: 
-  <a href="edp_ctr.html#goto"> GOTO </a>.
+  <a href="edp_ctr#goto"> GOTO </a>.
 <p>
    Examples: <br>
   1) In the following program, the macro fix_leu will be skipped, and
@@ -240,11 +240,11 @@ Available commands:<ul>
   Note: A label starts with an alphabetic character and is followed
   by a colon `:'. There is no space allowed within the label.
   The label may contain up to 
-  <a href="edp_g.html#max_num_chars"> max_num_chars </a> characters.
+  <a href="edp_g#max_num_chars"> max_num_chars </a> characters.
 <p>
   See also: 
-  <a href="edp_ctr.html#goto">GOTO</a> command and 
-  <a href="edp_g.html#pn">$(parameter)</a>
+  <a href="edp_ctr#goto">GOTO</a> command and 
+  <a href="edp_g#pn">$(parameter)</a>
 <p>
    Examples: <br>
   1) In a macro, one may have the following structure. If the $(p1)
@@ -285,7 +285,7 @@ Available commands:<ul>
   3)  The default file type is ".edp".
 <p>
   See also: 
-  <a href="edp_ctr.html#macro_file">@macro_file</a>
+  <a href="edp_ctr#macro_file">@macro_file</a>
 
 <p>
    Examples: <br>
@@ -366,7 +366,7 @@ Available commands:<ul>
 <li>	<i>file1</i> (input pdb),
 <li>	<i>sg </i>(space group),
 <li>	<i>edp_data</i> (default directory for macros), 
-<li>	<i><a href="edp_g.html#status">status</a></i>, ...  
+<li>	<i><a href="edp_g#status">status</a></i>, ...  
 </ul><br>
   8) An in-line parameter can only be the last part of an input line or
      of a command in a pipeline. If both exist, the latter one has a higher 
@@ -379,19 +379,19 @@ Available commands:<ul>
      white character(s), will be used in subsequent substitutions. 
      Good for repeating similar lines. It can also be used
      to input a parameter to a 
-     <a href="edp_d.html#alias">user-defined keyword</a>. 
+     <a href="edp_d#alias">user-defined keyword</a>. 
    
 <p>
-  Output <a href="edp_g.html#status">status</a>: 
+  Output <a href="edp_g#status">status</a>: 
   -3 indicates that the loop control is off limit.
 <p>
   See also: 
-  <a href="edp_ctr.html#macro_file">@macro_file</a>,
-  <a href="edp_g.html#pn">$(Pn)</a>, 
-  <a href="edp_d.html#alias">ALIAS</a>,
-  <a href="edp_ctr.html#if">IF</a>,
-  <a href="edp_m.html#setenv_delimiter">SETENV DELIMITER</a> and
-  <a href="edp_g.html#max_param"> maximum number of parameters</a>.
+  <a href="edp_ctr#macro_file">@macro_file</a>,
+  <a href="edp_g#pn">$(Pn)</a>, 
+  <a href="edp_d#alias">ALIAS</a>,
+  <a href="edp_ctr#if">IF</a>,
+  <a href="edp_m#setenv_delimiter">SETENV DELIMITER</a> and
+  <a href="edp_g#max_param"> maximum number of parameters</a>.
 
 <p>
    Examples: <br>
@@ -496,9 +496,9 @@ Available commands:<ul>
   command. PAUSE will only work in interactive mode.
 <p>
   See also: 
-  <a href="edp_ctr.html#parameter">PARAMETER</a>,
-  <a href="edp_m.html#setenv_inter">SETENV INTER</a> and
-  <a href="edp_ctr.html#macro_file">@macro_file</a>
+  <a href="edp_ctr#parameter">PARAMETER</a>,
+  <a href="edp_m#setenv_inter">SETENV INTER</a> and
+  <a href="edp_ctr#macro_file">@macro_file</a>
 <p>
    Examples: <br>
   1)  In a macro, a PAUSE command can be used to display
@@ -552,7 +552,7 @@ pool, and initiallizes the ON-atom buffer.
 <br>  6)  The symbol "\" sets ALL to be the selection pool and does nothing to 
 ON-atom buffer. 
 <p>
-   Also see <a href="edp_g.html#command_interpretation">
+   Also see <a href="edp_g#command_interpretation">
 command interpretation</a>
 <p>
    Examples: <br>
@@ -621,8 +621,8 @@ command interpretation</a>
       RESET
 <p>
   See also:
-  <a href="edp_s.html#initial">INITIAL</a> and
-  <a href="edp_i.html#read">READ</a>
+  <a href="edp_s#initial">INITIAL</a> and
+  <a href="edp_i#read">READ</a>
 <p>
    Examples: <br>
   1) Erase any modification made to the records
@@ -650,7 +650,7 @@ command interpretation</a>
   Note: It has no effect as a top level command.
 <p>
   See also: 
-  <a href="edp_ctr.html#goto">GOTO</a> and 
+  <a href="edp_ctr#goto">GOTO</a> and 
   <a href="pn">$(Pn)</a>
 <p>
    Examples: <br>
@@ -696,8 +696,8 @@ command interpretation</a>
       opened PDB file, respectively. <br>
 <p>
   See also: 
-  <a href="edp_m.html#file">FILE</a> and
-  <a href="edp_i.html#write">WRITE</a>
+  <a href="edp_m#file">FILE</a> and
+  <a href="edp_i#write">WRITE</a>
 <p>
    Examples: <br>
   1)  Create a macro, test.edp, of a loop structure.

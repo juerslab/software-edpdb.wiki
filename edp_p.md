@@ -327,29 +327,29 @@ files is sometimes desirable, since they contain execution history.
 
 <hr><h3><a name="selection">Selection Commands  </a></h3>
           The currently available selection commands are as follows: <br>
-	<a href="edp_s.html#atom">	ATOM	</a>,
-	<a href="edp_s.html#bfactor">	B	</a>,
-	<a href="edp_s.html#ca">		CA	</a>,
-	<a href="edp_s.html#chain">	CHAIN 	</a>,
-	<a href="edp_s.html#exclude">	EXCLUDE	</a>,
-	<a href="edp_s.html#extract">	EXTRACT	</a>,
-	<a href="edp_s.html#group">	GROUP	</a>,
-	<a href="edp_s.html#include">	INCLUDE	</a>,
-	<a href="edp_s.html#initial">	INITIAL	</a>,
-	<a href="edp_s.html#load">	LOAD	</a>,
-	<a href="edp_s.html#main">	MAIN	</a>,
-	<a href="edp_s.html#match">	MATCH	</a>,
-	<a href="edp_s.html#mmi">		MMI	</a>,
-	<a href="edp_s.html#mmir">	MMIR	</a>,
-	<a href="edp_s.html#more">	MORE	</a>,
-	<a href="edp_s.html#nayb">	NAYB 	</a>,
-	<a href="edp_s.html#naybr">	NAYBR	</a>,
-	<a href="edp_s.html#residue">	RESIDUE	</a>,
-	<a href="edp_s.html#side">	SIDE	</a>,
-	<a href="edp_s.html#swap">	SWAP	</a>,
-	<a href="edp_s.html#wfactor">	W	</a>,
-	<a href="edp_s.html#xcoor">	X,Y,Z	</a> and
-	<a href="edp_s.html#zone">	ZONE	</a>.
+	<a href="edp_s#atom">	ATOM	</a>,
+	<a href="edp_s#bfactor">	B	</a>,
+	<a href="edp_s#ca">		CA	</a>,
+	<a href="edp_s#chain">	CHAIN 	</a>,
+	<a href="edp_s#exclude">	EXCLUDE	</a>,
+	<a href="edp_s#extract">	EXTRACT	</a>,
+	<a href="edp_s#group">	GROUP	</a>,
+	<a href="edp_s#include">	INCLUDE	</a>,
+	<a href="edp_s#initial">	INITIAL	</a>,
+	<a href="edp_s#load">	LOAD	</a>,
+	<a href="edp_s#main">	MAIN	</a>,
+	<a href="edp_s#match">	MATCH	</a>,
+	<a href="edp_s#mmi">		MMI	</a>,
+	<a href="edp_s#mmir">	MMIR	</a>,
+	<a href="edp_s#more">	MORE	</a>,
+	<a href="edp_s#nayb">	NAYB 	</a>,
+	<a href="edp_s#naybr">	NAYBR	</a>,
+	<a href="edp_s#residue">	RESIDUE	</a>,
+	<a href="edp_s#side">	SIDE	</a>,
+	<a href="edp_s#swap">	SWAP	</a>,
+	<a href="edp_s#wfactor">	W	</a>,
+	<a href="edp_s#xcoor">	X,Y,Z	</a> and
+	<a href="edp_s#zone">	ZONE	</a>.
 <p>
           Selection commands define the <code>ON/OFF</code> status of the records, as
 necessary to prepare groups of atoms for other EdPDB functions. 
@@ -425,39 +425,39 @@ residues from the <code>TMP</code> group.
 
 <hr><h3><a name="calculation">Calculation Commands  </a></h3>
           The currently available calculation commands are <br>
-	    <a href="edp_c.html#ab">	AB	</a>,
-	    <a href="edp_c.html#abc">	ABC	</a>,
-	    <a href="edp_c.html#abcd">	ABCD	</a>,
-	    <a href="edp_c.html#access">	ACCESS	</a>,
-	    <a href="edp_c.html#analyze">	ANALYZE	</a>,
-	    <a href="edp_c.html#avb">	AVB	</a>,
-	    <a href="edp_c.html#axis">	AXIS	</a>,
-	    <a href="edp_c.html#bridge">	BRIDGE	</a>,
-	    <a href="edp_c.html#diff">	DIFF	</a>,
-	    <a href="edp_c.html#distance">	DISTANCE	</a>,
-	    <a href="edp_c.html#euler">	EULER	</a>,
-	    <a href="edp_c.html#harker">	HARKER	</a>,
-	    <a href="edp_c.html#clique">	CLIQUE	</a>,
-	    <a href="edp_c.html#closer">	CLOSER	</a>,
-	    <a href="edp_c.html#correlation">	CORRELATION	</a>,
-	    <a href="edp_c.html#jiggle">	JIGGLE	</a>,
-	    <a href="edp_c.html#sdist">	SDISTANCE	</a>,
-	    <a href="edp_c.html#momentinertia">	MOMENTINERTIA	</a>,
-	    <a href="edp_c.html#movecenter">	MOVECENTER	</a>,
-	    <a href="edp_c.html#newxyz">	NEWXYZ	</a>,
-	    <a href="edp_c.html#overlay">	OVERLAY	</a>,
-	    <a href="edp_c.html#planar">	PLANAR	</a>,
-	    <a href="edp_c.html#polar">	POLAR	</a>,
-	    <a href="edp_c.html#vec_pv">	PV	</a>,
-	    <a href="edp_c.html#ratio">	RATIO	</a>,
-	    <a href="edp_c.html#rmsw">	RMSW	</a>,
-	    <a href="edp_c.html#rtn">	RTN	</a>,
-	    <a href="edp_c.html#shape">	SHAPE	</a>,
-	    <a href="edp_c.html#sort">	SORT	</a>,
-	    <a href="edp_c.html#sumw">	SUMW	</a>,
-	    <a href="edp_c.html#volume">	VOLUME	</a>,
-	    <a href="edp_c.html#vec_vp">	VP	</a> and
-	    <a href="edp_c.html#vec_vv">	VV	</a>.
+	    <a href="edp_c#ab">	AB	</a>,
+	    <a href="edp_c#abc">	ABC	</a>,
+	    <a href="edp_c#abcd">	ABCD	</a>,
+	    <a href="edp_c#access">	ACCESS	</a>,
+	    <a href="edp_c#analyze">	ANALYZE	</a>,
+	    <a href="edp_c#avb">	AVB	</a>,
+	    <a href="edp_c#axis">	AXIS	</a>,
+	    <a href="edp_c#bridge">	BRIDGE	</a>,
+	    <a href="edp_c#diff">	DIFF	</a>,
+	    <a href="edp_c#distance">	DISTANCE	</a>,
+	    <a href="edp_c#euler">	EULER	</a>,
+	    <a href="edp_c#harker">	HARKER	</a>,
+	    <a href="edp_c#clique">	CLIQUE	</a>,
+	    <a href="edp_c#closer">	CLOSER	</a>,
+	    <a href="edp_c#correlation">	CORRELATION	</a>,
+	    <a href="edp_c#jiggle">	JIGGLE	</a>,
+	    <a href="edp_c#sdist">	SDISTANCE	</a>,
+	    <a href="edp_c#momentinertia">	MOMENTINERTIA	</a>,
+	    <a href="edp_c#movecenter">	MOVECENTER	</a>,
+	    <a href="edp_c#newxyz">	NEWXYZ	</a>,
+	    <a href="edp_c#overlay">	OVERLAY	</a>,
+	    <a href="edp_c#planar">	PLANAR	</a>,
+	    <a href="edp_c#polar">	POLAR	</a>,
+	    <a href="edp_c#vec_pv">	PV	</a>,
+	    <a href="edp_c#ratio">	RATIO	</a>,
+	    <a href="edp_c#rmsw">	RMSW	</a>,
+	    <a href="edp_c#rtn">	RTN	</a>,
+	    <a href="edp_c#shape">	SHAPE	</a>,
+	    <a href="edp_c#sort">	SORT	</a>,
+	    <a href="edp_c#sumw">	SUMW	</a>,
+	    <a href="edp_c#volume">	VOLUME	</a>,
+	    <a href="edp_c#vec_vp">	VP	</a> and
+	    <a href="edp_c#vec_vv">	VV	</a>.
 <p>
           EdPDB can carry out a variety of structural analyses and
 coordinate rotation and translation operations.
@@ -572,12 +572,12 @@ any <code>OH</code> atoms that might be associated with another residue type
 
 <hr><h3><a name="io_commands">Input/Output Commands  </a></h3>
           The input/output commands are 
-            <a href="edp_i.html#append">   APPEND  </a>,
-            <a href="edp_i.html#exit">     EXIT    </a>,
-            <a href="edp_i.html#list">     LIST    </a>,
-            <a href="edp_i.html#read">     READ    </a>,
-            <a href="edp_i.html#sequence"> SEQUENCE        </a> and
-            <a href="edp_i.html#write">    WRITE   </a>.
+            <a href="edp_i#append">   APPEND  </a>,
+            <a href="edp_i#exit">     EXIT    </a>,
+            <a href="edp_i#list">     LIST    </a>,
+            <a href="edp_i#read">     READ    </a>,
+            <a href="edp_i#sequence"> SEQUENCE        </a> and
+            <a href="edp_i#write">    WRITE   </a>.
 <p>
           As an editor program, EdPDB can output an edited file to the
 terminal or create a new file in the <i>PDB</i> format.  The user also has
@@ -606,18 +606,18 @@ molecules with thermal factors less than 10 A^2.
 <hr><h3><a name="control"> Control Commands </a></h3>
           The control commands and related options include <br>
 Available commands:
-            <a href="edp_ctr.html#macro_file">      @macro_file     </a>,
-            <a href="edp_ctr.html#close">           CLOSE   </a>,
-            <a href="edp_ctr.html#goto">            GOTO    </a>,
-            <a href="edp_ctr.html#label_statement"> label_statement:  </a>,
-            <a href="edp_m.html#setenv_maxerr">     MAXERR  </a>,
-            <a href="edp_ctr.html#parameter">       PARAMETER       </a>,
-            <a href="edp_ctr.html#pause">           PAUSE   </a>,
-            <a href="edp_ctr.html#quit">            QUIT    </a>,
-            <a href="edp_ctr.html#reset">           RESET   </a>,
-            <a href="edp_ctr.html#return">          RETURN  </a>,
-            <a href="edp_ctr.html#rewind">          REWIND  </a> and
-            <a href="edp_ctr.html#system">          SYSTEM  </a>.
+            <a href="edp_ctr#macro_file">      @macro_file     </a>,
+            <a href="edp_ctr#close">           CLOSE   </a>,
+            <a href="edp_ctr#goto">            GOTO    </a>,
+            <a href="edp_ctr#label_statement"> label_statement:  </a>,
+            <a href="edp_m#setenv_maxerr">     MAXERR  </a>,
+            <a href="edp_ctr#parameter">       PARAMETER       </a>,
+            <a href="edp_ctr#pause">           PAUSE   </a>,
+            <a href="edp_ctr#quit">            QUIT    </a>,
+            <a href="edp_ctr#reset">           RESET   </a>,
+            <a href="edp_ctr#return">          RETURN  </a>,
+            <a href="edp_ctr#rewind">          REWIND  </a> and
+            <a href="edp_ctr#system">          SYSTEM  </a>.
 <p>
           Control commands are used to change the status of either the
 program or the input/output files.  Many commands in this category
@@ -629,17 +629,17 @@ sub-process without terminating the EdPDB program.
 
 <hr><h3><a name="definition"> Definition Commands </a></h3>
           The current definition commands include 
-            <a href="edp_d.html#alias">   ALIAS   </a>,
-            <a href="edp_d.html#cell">    CELL    </a>,
-            <a href="edp_d.html#dfab">    DFAB    </a>,
-            <a href="edp_d.html#dfabc">   DFABC   </a>,
-            <a href="edp_d.html#dfabcd">  DFABCD  </a>,
-            <a href="edp_d.html#dfbrg">   DFBRG   </a>,
-            <a href="edp_d.html#dfca">    DFCA    </a>,
-            <a href="edp_d.html#dfnewxyz">        DFNEWXYZ        </a>,
-            <a href="edp_d.html#dfmain">  DFMAIN  </a>,
-            <a href="edp_d.html#dfres">   DFRES   </a> and
-            <a href="edp_d.html#symmetry">        SYMMETRY        </a>.
+            <a href="edp_d#alias">   ALIAS   </a>,
+            <a href="edp_d#cell">    CELL    </a>,
+            <a href="edp_d#dfab">    DFAB    </a>,
+            <a href="edp_d#dfabc">   DFABC   </a>,
+            <a href="edp_d#dfabcd">  DFABCD  </a>,
+            <a href="edp_d#dfbrg">   DFBRG   </a>,
+            <a href="edp_d#dfca">    DFCA    </a>,
+            <a href="edp_d#dfnewxyz">        DFNEWXYZ        </a>,
+            <a href="edp_d#dfmain">  DFMAIN  </a>,
+            <a href="edp_d#dfres">   DFRES   </a> and
+            <a href="edp_d#symmetry">        SYMMETRY        </a>.
 <p>
           Each command is followed by an argument that defines sets of
 atoms or templates or parameters that are used in subsequent
@@ -672,13 +672,13 @@ names in the current directory without terminating EdPDB.
 and/or to provide the user with help when needed.
 <p>
           They include 
-            <a href="edp_m.html#comment"> comment </a>,
-            <a href="edp_m.html#clear">   CLEAR   </a>,
-            <a href="edp_m.html#file">    FILE    </a>,
-            <a href="edp_m.html#help">    HELP    </a>,
-            <a href="edp_m.html#prompt">  PROMPT  </a>,
-            <a href="edp_m.html#setenv">  SETENV  </a> and
-            <a href="edp_m.html#shdf">    SHDF    </a>.
+            <a href="edp_m#comment"> comment </a>,
+            <a href="edp_m#clear">   CLEAR   </a>,
+            <a href="edp_m#file">    FILE    </a>,
+            <a href="edp_m#help">    HELP    </a>,
+            <a href="edp_m#prompt">  PROMPT  </a>,
+            <a href="edp_m#setenv">  SETENV  </a> and
+            <a href="edp_m#shdf">    SHDF    </a>.
 
 <hr><h2><a name="examples">EXAMPLES</a></h2>
           In this section, several examples are given to show the use,

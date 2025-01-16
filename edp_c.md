@@ -14,50 +14,50 @@
 
 <h1>    	Calculation 		</h1>
 Available commands:
-	    <a href="edp_c.html#ab">	AB	</a>,
-	    <a href="edp_c.html#abc">	ABC	</a>,
-	    <a href="edp_c.html#abcd">	ABCD	</a>,
-	    <a href="edp_c.html#access">	ACCESS	</a>,
-	    <a href="edp_c.html#analyze">	ANALYZE	</a>,
-	    <a href="edp_c.html#avb">	AVB	</a>,
-	    <a href="edp_c.html#axis">	AXIS	</a>,
-	    <a href="edp_c.html#bridge">	BRIDGE	</a>,
-	    <a href="edp_c.html#clique">	CLIQUE	</a>,
-	    <a href="edp_c.html#closer">	CLOSER	</a>,
-	    <a href="edp_c.html#correlation">	CORRELATION	</a>,
-	    <a href="edp_c.html#diff">	DIFF	</a>,
-	    <a href="edp_c.html#distance">	DISTANCE	</a>,
-	    <a href="edp_c.html#dock">	DOCK	</a>,
-	    <a href="edp_c.html#doit">	DOIT	</a>,
-	    <a href="edp_c.html#eigen">	EIGEN	</a>,
-	    <a href="edp_c.html#euler">	EULER	</a>,
-	    <a href="edp_c.html#harker">	HARKER	</a>,
-	    <a href="edp_c.html#jiggle">	JIGGLE	</a>,
-	    <a href="edp_c.html#match3d">	MATCH3D	</a>,
-	    <a href="edp_c.html#momentinertia">	MOMENTINERTIA	</a>,
-	    <a href="edp_c.html#movecenter">	MOVECENTER	</a>,
-	    <a href="edp_c.html#mw">	MW 	</a>,
-	    <a href="edp_c.html#newxyz">	NEWXYZ	</a>,
-	    <a href="edp_c.html#overlay">	OVERLAY	</a>,
-            <a href="edp_c.html#pclique">	PCLIQUE</a>, 
-	    <a href="edp_c.html#pdist">	PDIST	</a>,
-            <a href="edp_c.html#pdoit">	PDOIT</a>, 
-            <a href="edp_c.html#poverlay">	POVERLAY</a>, 
-            <a href="edp_c.html#psdist">	PSDIST</a>, and
-	    <a href="edp_c.html#planar">	PLANAR	</a>,
-	    <a href="edp_c.html#polar">	POLAR	</a>,
-	    <a href="edp_c.html#ratio">	RATIO	</a>,
-	    <a href="edp_c.html#rmsw">	RMSW	</a>,
-	    <a href="edp_c.html#rtn">	RTN	</a>,
-            <a href="edp_c.html#sclique">	SCLIQUE</a>.  
-	    <a href="edp_c.html#sdist">	SDISTANCE	</a>,
-	    <a href="edp_c.html#shape">	SHAPE	</a>,
-	    <a href="edp_c.html#sort">	SORT	</a>,
-	    <a href="edp_c.html#sumw">	SUMW	</a>,
-	    <a href="edp_c.html#touch">	TOUCH	</a>,
-	    <a href="edp_c.html#vector">	VECTOR 	</a>,
-	    <a href="edp_c.html#vm">	VM	</a> and
-	    <a href="edp_c.html#volume">	VOLUME	</a>.
+	    <a href="edp_c#ab">	AB	</a>,
+	    <a href="edp_c#abc">	ABC	</a>,
+	    <a href="edp_c#abcd">	ABCD	</a>,
+	    <a href="edp_c#access">	ACCESS	</a>,
+	    <a href="edp_c#analyze">	ANALYZE	</a>,
+	    <a href="edp_c#avb">	AVB	</a>,
+	    <a href="edp_c#axis">	AXIS	</a>,
+	    <a href="edp_c#bridge">	BRIDGE	</a>,
+	    <a href="edp_c#clique">	CLIQUE	</a>,
+	    <a href="edp_c#closer">	CLOSER	</a>,
+	    <a href="edp_c#correlation">	CORRELATION	</a>,
+	    <a href="edp_c#diff">	DIFF	</a>,
+	    <a href="edp_c#distance">	DISTANCE	</a>,
+	    <a href="edp_c#dock">	DOCK	</a>,
+	    <a href="edp_c#doit">	DOIT	</a>,
+	    <a href="edp_c#eigen">	EIGEN	</a>,
+	    <a href="edp_c#euler">	EULER	</a>,
+	    <a href="edp_c#harker">	HARKER	</a>,
+	    <a href="edp_c#jiggle">	JIGGLE	</a>,
+	    <a href="edp_c#match3d">	MATCH3D	</a>,
+	    <a href="edp_c#momentinertia">	MOMENTINERTIA	</a>,
+	    <a href="edp_c#movecenter">	MOVECENTER	</a>,
+	    <a href="edp_c#mw">	MW 	</a>,
+	    <a href="edp_c#newxyz">	NEWXYZ	</a>,
+	    <a href="edp_c#overlay">	OVERLAY	</a>,
+            <a href="edp_c#pclique">	PCLIQUE</a>, 
+	    <a href="edp_c#pdist">	PDIST	</a>,
+            <a href="edp_c#pdoit">	PDOIT</a>, 
+            <a href="edp_c#poverlay">	POVERLAY</a>, 
+            <a href="edp_c#psdist">	PSDIST</a>, and
+	    <a href="edp_c#planar">	PLANAR	</a>,
+	    <a href="edp_c#polar">	POLAR	</a>,
+	    <a href="edp_c#ratio">	RATIO	</a>,
+	    <a href="edp_c#rmsw">	RMSW	</a>,
+	    <a href="edp_c#rtn">	RTN	</a>,
+            <a href="edp_c#sclique">	SCLIQUE</a>.  
+	    <a href="edp_c#sdist">	SDISTANCE	</a>,
+	    <a href="edp_c#shape">	SHAPE	</a>,
+	    <a href="edp_c#sort">	SORT	</a>,
+	    <a href="edp_c#sumw">	SUMW	</a>,
+	    <a href="edp_c#touch">	TOUCH	</a>,
+	    <a href="edp_c#vector">	VECTOR 	</a>,
+	    <a href="edp_c#vm">	VM	</a> and
+	    <a href="edp_c#volume">	VOLUME	</a>.
 <p>
       EdPDB performs various structural analyses and coordinate
   rotation-translation operations.
@@ -110,10 +110,10 @@ Available commands:
       B distance. <br>
 <p>
   See also:
-  <a href="edp_c.html#abc">ABC</a>,
-  <a href="edp_c.html#abcd">ABCD</a>,
-  <a href="edp_d.html#dfab">DFAB</a> and
-  <a href="edp_s.html#load">LOAD</a>
+  <a href="edp_c#abc">ABC</a>,
+  <a href="edp_c#abcd">ABCD</a>,
+  <a href="edp_d#dfab">DFAB</a> and
+  <a href="edp_s#load">LOAD</a>
 <p>
    Examples: <br>
   1) Calculate the N-CA bonds in amino acid residues
@@ -185,10 +185,10 @@ Available commands:
       B-C angle. <br>
 <p>
   See also:
-  <a href="edp_c.html#ab">AB</a>,
-  <a href="edp_c.html#abcd">ABCD</a>,
-  <a href="edp_d.html#dfabc">DFABC</a> and
-  <a href="edp_s.html#load">LOAD</a>
+  <a href="edp_c#ab">AB</a>,
+  <a href="edp_c#abcd">ABCD</a>,
+  <a href="edp_d#dfabc">DFABC</a> and
+  <a href="edp_s#load">LOAD</a>
 <p>
    Examples: <br>
   1) Calculate the N-CA-C angles in amino acid residues
@@ -240,10 +240,10 @@ Available commands:
       D torsion angle. <br>
 <p>
   See also:
-  <a href="edp_c.html#ab">AB</a>,
-  <a href="edp_c.html#abc">ABC</a>,
-  <a href="edp_d.html#dfabcd">DFABCD</a> and
-  <a href="edp_s.html#load">LOAD</a>
+  <a href="edp_c#ab">AB</a>,
+  <a href="edp_c#abc">ABC</a>,
+  <a href="edp_d#dfabcd">DFABCD</a> and
+  <a href="edp_s#load">LOAD</a>
 <p>
    Examples: <br>
   1) Calculate the N-CA-C-N (psi) angles in the peptide.
@@ -344,13 +344,13 @@ Available commands:
       ON atom buffer, a list of accessible area vs. Z-section will be
       output in a Z-increasing order.  <br>
 <p>
-  <a href="edp_m.html#setenv_vb">Verbose</a> range:1,3
+  <a href="edp_m#setenv_vb">Verbose</a> range:1,3
 <p>
   See also:
-  <a href="edp_m.html#file">FILE</a>,
-  <a href="edp_c.html#shape">SHAPE</a>,
-  <a href="edp_c.html#sumw">SUMW</a> and
-  <a href="edp_c.html#volume">VOLUME</a>
+  <a href="edp_m#file">FILE</a>,
+  <a href="edp_c#shape">SHAPE</a>,
+  <a href="edp_c#sumw">SUMW</a> and
+  <a href="edp_c#volume">VOLUME</a>
 <p>
    Examples: <br>
   1) Calculate the solvent accessible area (<i>SAA</i>) of an isolated
@@ -421,14 +421,14 @@ Available commands:
       that eg. the average of -179.0 and 179.0 degrees would be
       180.0 degrees, not 0.0 degree. (This option has bugs!)
  <p>
-  Output  <a href="edp_ctr.html#parameter">Status</a>: 
+  Output  <a href="edp_ctr#parameter">Status</a>: 
  -3, no record is selected for analysis.&nbsp;</p>
 <p>
   See also:
-  <a href="edp_c.html#avb">AVB</a>,
-  <a href="edp_c.html#momentinertia">MOMENTINERTIA</a>,
-  <a href="edp_c.html#rmsw">RMSW</a> and
-  <a href="edp_c.html#sumw">SUMW</a>
+  <a href="edp_c#avb">AVB</a>,
+  <a href="edp_c#momentinertia">MOMENTINERTIA</a>,
+  <a href="edp_c#rmsw">RMSW</a> and
+  <a href="edp_c#sumw">SUMW</a>
 <p>
    Examples: <br>
   1) Calculate the statistics of backbone atoms
@@ -462,9 +462,9 @@ Available commands:
       AVB [(X, Y, Z, W)]
 <p>
   See also:
-  <a href="edp_c.html#analyze">ANALYZE</a>,
-  <a href="edp_c.html#rmsw">RMSW</a> and
-  <a href="edp_c.html#sumw">SUMW</a>
+  <a href="edp_c#analyze">ANALYZE</a>,
+  <a href="edp_c#rmsw">RMSW</a> and
+  <a href="edp_c#sumw">SUMW</a>
 <p>
    Examples: <br>
   1) In the following example, we will calculate the average B factor
@@ -531,8 +531,8 @@ Available commands:
       corresponding <i>axis_id</i> would be X,Y and Z. <br>
 <p>
   See also:
-  <a href="edp_c.html#rtn">RTN</a> and
-  <a href="edp_c.html#vector"> VECTOR</a>
+  <a href="edp_c#rtn">RTN</a> and
+  <a href="edp_c#vector"> VECTOR</a>
 <p>
    Examples: <br>
   1) Analyze the rotation-translation matrix in the file <i>rtn_.txt</i> which
@@ -541,7 +541,7 @@ Available commands:
       axis rtn_.txt
 </pre>
   See also: the example on how to calculate a 
-  <a href="edp_h.html#hinge_bending_angle">Hinge bending angle</a>.
+  <a href="edp_h#hinge_bending_angle">Hinge bending angle</a>.
 <p>
 
 <hr><a name="bridge">
@@ -574,10 +574,10 @@ Available commands:
   for both atom_w and atom_z. 
 <p>
   See also:
-  <a href="edp_c.html#ab">AB</a>,
-  <a href="edp_c.html#abc">ABC</a>,
-  <a href="edp_c.html#abcd">ABCD</a> and
-  <a href="edp_d.html#dfbrg">DEFINE BRIDGE</a>
+  <a href="edp_c#ab">AB</a>,
+  <a href="edp_c#abc">ABC</a>,
+  <a href="edp_c#abcd">ABCD</a> and
+  <a href="edp_d#dfbrg">DEFINE BRIDGE</a>
 <p>
    Examples: <br>
   1) Search for candidates of sites of engineered disulfide bridges.
@@ -643,8 +643,8 @@ Available commands:
   Reference: H.M. Grindley et.al. <i>J. Mol. Biol.</i> (1993), 229, 707-721.
 <p>
   See also:
-  <a href="edp_c.html#bridge">BRIDGE</a> and
-  <a href="edp_c.html#overlay">OVERLAY</a>
+  <a href="edp_c#bridge">BRIDGE</a> and
+  <a href="edp_c#overlay">OVERLAY</a>
 <p>
    Examples: <br>
   1) To find a similar residue arrangement to the Ser-His-Asp
@@ -698,8 +698,8 @@ Available commands:
       calculation. <br>
 <p>
   See also:
-  <a href="edp_c.html#distance">DISTANCE</a> and
-  <a href="edp_c.html#sdist">SDISTANCE</a>
+  <a href="edp_c#distance">DISTANCE</a> and
+  <a href="edp_c#sdist">SDISTANCE</a>
 <p>
    Examples: <br>
   1) For the protein molecule which has interdomain hinge bending
@@ -757,14 +757,14 @@ Available commands:
 </blockquote>
 <p>
   See also:
-  <a href="edp_c.html#diff">DIFF</a> and 
-  <a href="edp_c.html#ratio">RATIO</a>
+  <a href="edp_c#diff">DIFF</a> and 
+  <a href="edp_c#ratio">RATIO</a>
 <p>
    Examples: <br>
   1) Calculate the correlation between the distance of each protein
   atoms to a hinge bending axis and the B factor. Assume that the
   hinge bending axis is stored as a matrix in a file called <i>hinge.txt</i>
-  (see the examples of <a href="edp_c.html#axis">AXIS</a>).
+  (see the examples of <a href="edp_c#axis">AXIS</a>).
 <pre>
       initial 
       {ca ;  more }
@@ -786,7 +786,7 @@ Available commands:
 
 <h2> DIFF    </h2>
       Calculate the difference between the 
-  <a href="edp_g.html#display">displayed</a> (x, y, z, w, b)
+  <a href="edp_g#display">displayed</a> (x, y, z, w, b)
   (multiplied by a scale factor) of the ON atoms and that of a given
   group. The difference is defined as <br>
 <pre>
@@ -814,8 +814,8 @@ Available commands:
       The default <i>lamda</i> is 1.0. 
 <p> 
   See also:
-  <a href="edp_c.html#analyze">ANALYZE</a> and
-  <a href="edp_c.html#ratio">RATIO</a>
+  <a href="edp_c#analyze">ANALYZE</a> and
+  <a href="edp_c#ratio">RATIO</a>
 <p>
    Examples: <br>
   1) Calculate the coordinate shift between two sets of coordinates
@@ -907,9 +907,9 @@ Available commands:
       time the criterion is met. <br>
 <p>
   See also:
-  <a href="edp_c.html#ab">AB</a>,
-  <a href="edp_c.html#sdist">SDISTANCE</a> and
-  <a href="edp_s.html#nayb">NAYB</a>
+  <a href="edp_c#ab">AB</a>,
+  <a href="edp_c#sdist">SDISTANCE</a> and
+  <a href="edp_s#nayb">NAYB</a>
 <p>
    Examples: <br>
   1) Calculate 4.0 Å distance pairs between two zones, say zone 1 -
@@ -977,14 +977,14 @@ Available commands:
   corresponds to the maximum contact (<i>i.e.</i> of the largest number of atoms in the
   defined shell), which is defined here as the curvature radius.   
 <p>
-  Output  <a href="edp_ctr.html#parameter">Status</a>: 
+  Output  <a href="edp_ctr#parameter">Status</a>: 
   -3, error. 
 <p>
-  <a href="edp_m.html#setenv_vb">Verbose</a> range: 6-list the radii from the
+  <a href="edp_m#setenv_vb">Verbose</a> range: 6-list the radii from the
   last calculation in the Occ/W field. 
 <p>
   See also:
-  <a href="edp_c.html#momentinertia">MOMENTINERTIA</a>
+  <a href="edp_c#momentinertia">MOMENTINERTIA</a>
 <p>
    Examples: <br>
   1) Calcuate the curvature of the II4D BAR dimer. 
@@ -1031,18 +1031,18 @@ Available commands:
   6)  The <i>t(i)min.r</i> and <i>t(i)max.r</i> are the criteria for the torsion (or theta) angles.<br>
   7)  Atoms that satisfy the selection creteria will be store in the named-group, scr. <br>
  <p>
-  Output  <a href="edp_ctr.html#parameter">Status</a>: 
+  Output  <a href="edp_ctr#parameter">Status</a>: 
   -3, too many matches;  >=0, number of match(es). 
 <p>
-  <a href="edp_m.html#setenv_vb">Verbose</a> range:0,4
+  <a href="edp_m#setenv_vb">Verbose</a> range:0,4
 <p>
   See also:
-  <a href="edp_c.html#analyze">ANALYZE</a>,
-  <a href="edp_c.html#ab">AB</a>,
-  <a href="edp_c.html#abc">ABC</a>,
-  <a href="edp_c.html#abcd">ABCD</a>,
-  <a href="edp_c.html#distance">DISTANCE</a> and
-  <a href="edp_c.html#bridge">BRIDGE</a>
+  <a href="edp_c#analyze">ANALYZE</a>,
+  <a href="edp_c#ab">AB</a>,
+  <a href="edp_c#abc">ABC</a>,
+  <a href="edp_c#abcd">ABCD</a>,
+  <a href="edp_c#distance">DISTANCE</a> and
+  <a href="edp_c#bridge">BRIDGE</a>
 <p>
    Examples: <br>
   1) Analyze CA atoms
@@ -1141,7 +1141,7 @@ Available commands:
   <br>
 <p>
   See also: 
-  <a href="edp_c.html#vector">VECTOR</a>,
+  <a href="edp_c#vector">VECTOR</a>,
 <p>
    Examples: <br>
   1) calculate eigen values and vectors from the following matrix and store 
@@ -1192,9 +1192,9 @@ Available commands:
       eulerian angles (<i>e1, e2, e3</i>). <br>
 <p>
   See also: 
-  <a href="edp_c.html#analyze">ANALYZE</a>,
-  <a href="edp_c.html#polar">POLAR</a> and
-  <a href="edp_d.html#symmetry">SYMMETRY</a>
+  <a href="edp_c#analyze">ANALYZE</a>,
+  <a href="edp_c#polar">POLAR</a> and
+  <a href="edp_d#symmetry">SYMMETRY</a>
 <p>
    Examples: <br>
   1) Convert the eulerian angles in the ON records to the standard
@@ -1265,7 +1265,7 @@ Available commands:
       between the 1st and the 2nd atoms are calculated.  <br>
 <p>
   See also:
-  <a href="edp_d.html#symmetry">SYMMETRY</a>
+  <a href="edp_d#symmetry">SYMMETRY</a>
 <p>
    Examples: <br>
   1) Assuming the coordinates in the selected record (zone 1) are
@@ -1397,7 +1397,7 @@ in a file named by <i>file_name</i>. The default file name is
 <br> 6) The <code>NONSEQU</code> option allows permutation among secondary
 structures. Otherwise sequential order is enforced in the alignment.
 
-<br> 7) With different level of <a href="edp_m.html#setenv_vb">VERBOSE</a>
+<br> 7) With different level of <a href="edp_m#setenv_vb">VERBOSE</a>
 (0-6), match3d output different detailed results. For example, VERBOSE 2 
 lists the top two solutions if exist. VERBOSE 3 lists VERBOSE 2 output plus
 the detailed alignment of these two solutions. VERBOSE 4 lists all 
@@ -1414,12 +1414,12 @@ alignment of all solutions.
      Recognition of Hydrogen_bonded and Geometrical Features.
      <i>Biopolymers</i>, Vol. <b>22</b>, 2577-2637.
 <p>
-  Output  <a href="edp_ctr.html#parameter">Status</a>: 
+  Output  <a href="edp_ctr#parameter">Status</a>: 
    -3, there is no match found.&nbsp;
 <p>
   See also:
-  <a href="edp_c.html#overlay">OVERLAY</a> and
-  <a href="edp_s.html#align3d">ALIGN3D</a>.
+  <a href="edp_c#overlay">OVERLAY</a> and
+  <a href="edp_s#align3d">ALIGN3D</a>.
 
 <p>
     Examples: <br>
@@ -1486,8 +1486,8 @@ alignment of all solutions.
       is an text-string of upto four characters.
 <p>
   See also:
-  <a href="edp_c.html#rtn">RTN</a> and
-  <a href="edp_c.html#vector">VECTOR</a>
+  <a href="edp_c#rtn">RTN</a> and
+  <a href="edp_c#vector">VECTOR</a>
 <p>
    Examples: <br>
   1) Calculate an approximate radii of gyration of the protein
@@ -1641,7 +1641,7 @@ alignment of all solutions.
       atom_a, atom_b or atom_c will be replaced with the new
       coordinates. <br>
 <p>
-  See also:   <a href="edp_d.html#dfnewx">DFNEWXYZ</a>
+  See also:   <a href="edp_d#dfnewx">DFNEWXYZ</a>
 <p>
    Examples: <br>
    1) Benzene <br>
@@ -1804,13 +1804,13 @@ alignment of all solutions.
   3)  If the WEIGHT option is used, the atoms will be weighted
       according to the values in the W (occupancy) field of the ON atoms.
  <p>
-  Output  <a href="edp_ctr.html#parameter">Status</a>: 
+  Output  <a href="edp_ctr#parameter">Status</a>: 
  -2, one or both groups contain zero atom.&nbsp;&nbsp; <br>
 <p>
   See also:
-  <a href="edp_c.html#match3d">MATCH3D</a>,
-  <a href="edp_c.html#rtn">RTN</a> and
-  <a href="edp_e.html#setw">SETW</a>
+  <a href="edp_c#match3d">MATCH3D</a>,
+  <a href="edp_c#rtn">RTN</a> and
+  <a href="edp_e#setw">SETW</a>
 <p>
   Reference: A.D Mclachlan (1979). JMB 128, 49-79.
 <p>
@@ -1886,16 +1886,16 @@ alignment of all solutions.
   2)  For a pair of records to match each other, the first <i>mch_char</i>  
       (default is 1) character(s) of their 'atom' name must be the same. <br>
  <p>
-  Output  <a href="edp_ctr.html#parameter">Status</a>: 
+  Output  <a href="edp_ctr#parameter">Status</a>: 
 <p>
   Reference: H.M. Grindley et.al. <i>J. Mol. Biol.</i> (1993), 229, 707-721.
 <p>
   See also:
-  <a href="edp_c.html#clique">CLIQUE</a>,
-  <a href="edp_c.html#pdist">	PDIST</a>, 
-  <a href="edp_c.html#poverlay"> POVERLAY</a>, 
-  <a href="edp_c.html#psdist"> PSDIST</a>,and
-  <a href="edp_c.html#sclique"> SCLIQUE</a>
+  <a href="edp_c#clique">CLIQUE</a>,
+  <a href="edp_c#pdist">	PDIST</a>, 
+  <a href="edp_c#poverlay"> POVERLAY</a>, 
+  <a href="edp_c#psdist"> PSDIST</a>,and
+  <a href="edp_c#sclique"> SCLIQUE</a>
 <p>
    Examples: <br>
   1) 
@@ -1933,16 +1933,16 @@ alignment of all solutions.
       The <i>max_#_cliques</i> sets limit to the output list. Only will the
       first few cliques be listed. <br>
 <p>
-  Output  <a href="edp_ctr.html#parameter">Status</a>: 
+  Output  <a href="edp_ctr#parameter">Status</a>: 
   -3, too few or too many input records; >=0, successful. 
 <p>
   Reference: H.M. Grindley et.al. <i>J. Mol. Biol.</i> (1993), 229, 707-721.
 <p>
   See also:
-  <a href="edp_c.html#clique">CLIQUE</a>,
-  <a href="edp_c.html#pclique"> PCLIQUE</a>,
-  <a href="edp_c.html#pdist">	PDIST</a>, and
-  <a href="edp_c.html#poverlay"> POVERLAY</a>.
+  <a href="edp_c#clique">CLIQUE</a>,
+  <a href="edp_c#pclique"> PCLIQUE</a>,
+  <a href="edp_c#pdist">	PDIST</a>, and
+  <a href="edp_c#poverlay"> POVERLAY</a>.
 <p>
    Examples: <br>
   1) 
@@ -1999,10 +1999,10 @@ alignment of all solutions.
       time the criterion is met. <br>
 <p>
   See also:
-  <a href="edp_c.html#distance">DISTANCE</a>,
-  <a href="edp_c.html#psdist"> PSDIST</a>, 
-  <a href="edp_c.html#poverlay"> POVERLAY</a>, and 
-  <a href="edp_c.html#pclique"> PCLIQUE</a>.
+  <a href="edp_c#distance">DISTANCE</a>,
+  <a href="edp_c#psdist"> PSDIST</a>, 
+  <a href="edp_c#poverlay"> POVERLAY</a>, and 
+  <a href="edp_c#pclique"> PCLIQUE</a>.
 <p>
    Examples: <br>
   1) 
@@ -2032,10 +2032,10 @@ alignment of all solutions.
   1)  
 <p>
   See also:
-  <a href="edp_c.html#doit">DOIT</a>,
-  <a href="edp_c.html#psdist"> PSDIST</a>, 
-  <a href="edp_c.html#poverlay"> POVERLAY</a>, and 
-  <a href="edp_c.html#pclique"> PCLIQUE</a>.
+  <a href="edp_c#doit">DOIT</a>,
+  <a href="edp_c#psdist"> PSDIST</a>, 
+  <a href="edp_c#poverlay"> POVERLAY</a>, and 
+  <a href="edp_c#pclique"> PCLIQUE</a>.
 <p>
    Examples: <br>
   1) 
@@ -2065,14 +2065,14 @@ alignment of all solutions.
   Note: <br>
   1)  
 <p>   
-  Output  <a href="edp_ctr.html#parameter">Status</a>: 
+  Output  <a href="edp_ctr#parameter">Status</a>: 
   -3, no symmetry; >=0, number of the last output list.
 <p>
   See also:
-  <a href="edp_c.html#sdist">SDISTANCE</a>,
-  <a href="edp_c.html#pdist">PDIST</a>,
-  <a href="edp_c.html#poverlay"> POVERLAY</a>, and 
-  <a href="edp_c.html#pclique"> PCLIQUE</a>.
+  <a href="edp_c#sdist">SDISTANCE</a>,
+  <a href="edp_c#pdist">PDIST</a>,
+  <a href="edp_c#poverlay"> POVERLAY</a>, and 
+  <a href="edp_c#pclique"> PCLIQUE</a>.
 <p>
    Examples: <br>
   1) 
@@ -2110,16 +2110,16 @@ alignment of all solutions.
   3)  If the WEIGHT option is used, the atoms will be weighted
       according to the values in the W (occupancy) field of the ON atoms.
  <p>
-  Output  <a href="edp_ctr.html#parameter">Status</a>: 
+  Output  <a href="edp_ctr#parameter">Status</a>: 
 -3, input error (e.g. # of recordes in the two groups do not match);
 <p>
   See also:
-  <a href="edp_c.html#overlay">OVERLAY</a>,
-  <a href="edp_c.html#pdist">PDIST</a>, 
-  <a href="edp_c.html#pclique"> PCLIQUE</a>,
-  <a href="edp_c.html#match3d">MATCH3D</a>, 
-  <a href="edp_c.html#rtn">RTN</a> and
-  <a href="edp_e.html#setw">SETW</a>
+  <a href="edp_c#overlay">OVERLAY</a>,
+  <a href="edp_c#pdist">PDIST</a>, 
+  <a href="edp_c#pclique"> PCLIQUE</a>,
+  <a href="edp_c#match3d">MATCH3D</a>, 
+  <a href="edp_c#rtn">RTN</a> and
+  <a href="edp_e#setw">SETW</a>
 <p>
   Reference: A.D Mclachlan (1979). J. 128, 49-79.
 <p>
@@ -2157,7 +2157,7 @@ alignment of all solutions.
       the 'ideal' plane will be that previously defined (by <i>vector_id</i>).     
 <p>
   See also:
-  <a href="edp_c.html#vector">VECTOR</a>
+  <a href="edp_c#vector">VECTOR</a>
 <p>
    Examples: <br>
   1) Check the planarity of a Phe side chain, say residue 4 
@@ -2238,10 +2238,10 @@ alignment of all solutions.
       turned off. <br>
 <p>
   See also:
-  <a href="edp_c.html#axis">AXIS</a>,
-  <a href="edp_c.html#analyze">ANALYZE</a>,
-  <a href="edp_c.html#euler">EULER</a> and
-  <a href="edp_d.html#symmetry">SYMMETRY</a>
+  <a href="edp_c#axis">AXIS</a>,
+  <a href="edp_c#analyze">ANALYZE</a>,
+  <a href="edp_c#euler">EULER</a> and
+  <a href="edp_d#symmetry">SYMMETRY</a>
 <p>
    Examples: <br>
   1) Convert the polar angles in the ON records to the standard
@@ -2308,8 +2308,8 @@ alignment of all solutions.
   2)  The default <i>scale</i> is 1.0. The default <i>def_value</i> is 999.99. <br>
 <p>
   See also:
-  <a href="edp_c.html#analyze">ANALYZE</a> and
-  <a href="edp_c.html#diff">DIFF</a>
+  <a href="edp_c#analyze">ANALYZE</a> and
+  <a href="edp_c#diff">DIFF</a>
 <p>
    Examples: <br>
   1) Assume that we have two models of the same peptide chain.
@@ -2371,11 +2371,11 @@ alignment of all solutions.
       where the result for each residue will be written. <br>
 <p>
   See also:
-  <a href="edp_c.html#analyze">ANALYZE</a>,
-  <a href="edp_c.html#avb">AVB</a>,
-  <a href="edp_d.html#dfca">DFCA</a>,
-  <a href="edp_c.html#diff">DIFF</a> and
-  <a href="edp_c.html#sumw">SUMW</a>
+  <a href="edp_c#analyze">ANALYZE</a>,
+  <a href="edp_c#avb">AVB</a>,
+  <a href="edp_d#dfca">DFCA</a>,
+  <a href="edp_c#diff">DIFF</a> and
+  <a href="edp_c#sumw">SUMW</a>
 <p>
    Examples: <br>
   1) Calculate the coordinate difference between two models (say A
@@ -2429,25 +2429,25 @@ alignment of all solutions.
   2)  To use these three options, all parameters required by the
       main_option need to be specified.
  <p>
-  Output  <a href="edp_ctr.html#parameter">Status</a>= number of ON
+  Output  <a href="edp_ctr#parameter">Status</a>= number of ON
 atoms.&nbsp; <br>
 </p>
 <p>
   Available <i>main_options</i> are<ul>
-<li>  <a href="edp_c.html#rtn_abcd">	 	ABCD	</a>, 
-<li>  <a href="edp_c.html#rtn_axis">          AXIS    </a>,
-<li>  <a href="edp_c.html#rtn_center">        CENTER  </a>,
-<li>  <a href="edp_c.html#rtn_deorth">        DEORTH  </a>,
-<li>  <a href="edp_c.html#rtn_ezxz">          EZXZ    </a>,
-<li>  <a href="edp_c.html#rtn_ezyz">          EZYZ    </a>,
-<li>  <a href="edp_c.html#rtn_file">          FILE    </a>,
-<li>  <a href="edp_c.html#rtn_match">         MATCH   </a>,
-<li>  <a href="edp_c.html#rtn_matrix">        MATRIX  </a>,
-<li>  <a href="edp_c.html#rtn_orthog">        ORTHOG  </a>,
-<li>  <a href="edp_c.html#rtn_overlay">       OVERLAY </a>,
-<li>  <a href="edp_c.html#rtn_polar">         POLAR   </a>, 
-<li>  <a href="edp_c.html#rtn_symmetry">      SYMMETRY</a> and
-<li>  <a href="edp_c.html#rtn_v_align">       V_ALIGN </a>.
+<li>  <a href="edp_c#rtn_abcd">	 	ABCD	</a>, 
+<li>  <a href="edp_c#rtn_axis">          AXIS    </a>,
+<li>  <a href="edp_c#rtn_center">        CENTER  </a>,
+<li>  <a href="edp_c#rtn_deorth">        DEORTH  </a>,
+<li>  <a href="edp_c#rtn_ezxz">          EZXZ    </a>,
+<li>  <a href="edp_c#rtn_ezyz">          EZYZ    </a>,
+<li>  <a href="edp_c#rtn_file">          FILE    </a>,
+<li>  <a href="edp_c#rtn_match">         MATCH   </a>,
+<li>  <a href="edp_c#rtn_matrix">        MATRIX  </a>,
+<li>  <a href="edp_c#rtn_orthog">        ORTHOG  </a>,
+<li>  <a href="edp_c#rtn_overlay">       OVERLAY </a>,
+<li>  <a href="edp_c#rtn_polar">         POLAR   </a>, 
+<li>  <a href="edp_c#rtn_symmetry">      SYMMETRY</a> and
+<li>  <a href="edp_c#rtn_v_align">       V_ALIGN </a>.
 </ul>
 
 <hr><a name="rtn_abcd">
@@ -2474,8 +2474,8 @@ atoms.&nbsp; <br>
   atom of the residue, and should be called using a comma.
 <p>
   See also: 
-  <a href="edp_c.html#rtn_axis">AXIS</a> option and 
-  <a href="edp_c.html#abcd">ABCD</a> command
+  <a href="edp_c#rtn_axis">AXIS</a> option and 
+  <a href="edp_c#abcd">ABCD</a> command
 <p>
   Examples: <br>
   1) Set the chi-I torsion angle of residue 4 to -176.0 degrees,
@@ -2529,8 +2529,8 @@ atoms.&nbsp; <br>
       <code>0.0</code>. <br>
 <p>
   See also: 
-  <a href="edp_c.html#rtn_abcd">ABCD</a> option and
-  <a href="edp_c.html#vec_by_atom">VECTOR BY_ATOM</a> command
+  <a href="edp_c#rtn_abcd">ABCD</a> option and
+  <a href="edp_c#vec_by_atom">VECTOR BY_ATOM</a> command
 <p>
   Examples: <br>
   1) Rotate side chain chi-I angle (N-CA-CB-CG) of residue 4, by (-
@@ -2576,7 +2576,7 @@ atoms.&nbsp; <br>
   currently selected atoms.
 <p>
   See also: 
-  <a href="edp_c.html#momentinertia">MOMENTINERTIA</a>
+  <a href="edp_c#momentinertia">MOMENTINERTIA</a>
 <p>
   Examples: <br>
   1) Set the geometric center of the ON atoms to the origin.
@@ -2623,8 +2623,8 @@ atoms.&nbsp; <br>
       along the crystallographic <i>a, b</i> and <i>c</i> axes. <br>
 <p>
   See also:  
-  <a href="edp_c.html#rtn_orthog">ORTHOG</a> option and 
-  <a href="edp_d.html#cell">CELL</a> command 
+  <a href="edp_c#rtn_orthog">ORTHOG</a> option and 
+  <a href="edp_d#cell">CELL</a> command 
 <p>
   Examples: <br>
   1) Convert the coordinates of the ON atoms from Cartesian
@@ -2670,9 +2670,9 @@ atoms.&nbsp; <br>
   2)  The default <i>(t1, t2, t3)</i> is <code>(0.0, 0.0, 0.0)</code>. <br>
 <p>
   See also: 
-  <a href="edp_c.html#rtn_ezyz">EZYZ</a> and   
-  <a href="edp_c.html#rtn_polar">POLAR</a> options as well as 
-  <a href="edp_c.html#axis">AXIS</a> command
+  <a href="edp_c#rtn_ezyz">EZYZ</a> and   
+  <a href="edp_c#rtn_polar">POLAR</a> options as well as 
+  <a href="edp_c#axis">AXIS</a> command
 <p>
   Examples: <br>
   1) To rotate the ON atoms about X axis by 30.0 degrees.
@@ -2714,9 +2714,9 @@ atoms.&nbsp; <br>
   2)  The default <i>(t1, t2, t3)</i> is <code>(0.0, 0.0, 0.0)</code>. <br>
 <p>
   See also: 
-  <a href="edp_c.html#rtn_ezxz">EZXZ</a> and   
-  <a href="edp_c.html#rtn_polar">POLAR</a> options as well as 
-  <a href="edp_c.html#axis">AXIS</a> command
+  <a href="edp_c#rtn_ezxz">EZXZ</a> and   
+  <a href="edp_c#rtn_polar">POLAR</a> options as well as 
+  <a href="edp_c#axis">AXIS</a> command
 <p>
 
   Examples: <br>
@@ -2765,9 +2765,9 @@ atoms.&nbsp; <br>
   2)  The default file name, specified with a comma (,), is <i>rtn_.txt</i>. <br>
 <p>
   See also: 
-  <a href="edp_c.html#momentinertia">MOMENTINERTIA</a>,
-  <a href="edp_c.html#movecenter">MOVECENTER</a> and
-  <a href="edp_c.html#overlay">OVERLAY</a>
+  <a href="edp_c#momentinertia">MOMENTINERTIA</a>,
+  <a href="edp_c#movecenter">MOVECENTER</a> and
+  <a href="edp_c#overlay">OVERLAY</a>
 <p>
   Examples: <br>
   1) To apply the transformation matrix in a file <i>rtn_.txt</i> to the
@@ -2826,7 +2826,7 @@ atoms.&nbsp; <br>
   3)  The vector connecting the two atoms should not be parallel to
       the rotation axis. <br>
 <p>
-  See also:   <a href="edp_c.html#rtn_polar">POLAR</a> option
+  See also:   <a href="edp_c#rtn_polar">POLAR</a> option
 <p>
   Examples: <br>
   1) To match the Ca of residue A1 to the Ca of residue B1 by a 72
@@ -2861,7 +2861,7 @@ atoms.&nbsp; <br>
       where (x, y, z) stands for old coordinate, and (x', y', z') stands
       for the new coordinate.  <br>
 <p>
-  See also: the <a href="edp_c.html#rtn_file">FILE</a> option
+  See also: the <a href="edp_c#rtn_file">FILE</a> option
 <p>
   Examples: <br>
   1) Rotate the coordinates by 180 degrees about Z.
@@ -2911,8 +2911,8 @@ atoms.&nbsp; <br>
       along the crystallographic <i>a, b</i> and <i>c</i> axes. <br>
 <p>
   See also:  
-  <a href="edp_c.html#rtn_deorth">DEORTH</a> option and 
-  <a href="edp_d.html#cell">CELL</a> command
+  <a href="edp_c#rtn_deorth">DEORTH</a> option and 
+  <a href="edp_d#cell">CELL</a> command
 <p>
   Examples: <br>
   1) Convert the coordinates of the ON atoms from the
@@ -2980,8 +2980,8 @@ atoms.&nbsp; <br>
       atom on y-z plane. <br>
 <p>
   See also: the
-  <a href="edp_c.html#rtn_v_align">V_ALIGN</a> option and 
-  <a href="edp_c.html#overlay">OVERLAY</a> command
+  <a href="edp_c#rtn_v_align">V_ALIGN</a> option and 
+  <a href="edp_c#overlay">OVERLAY</a> command
 <p>
   Examples: <br>
   1) Rotate-translate the side chain of residue A100 by overlaying its
@@ -3040,9 +3040,9 @@ atoms.&nbsp; <br>
       is <code>(0.0, 0.0, 0.0)</code>. <br>
 <p>
   See also: 
-  <a href="edp_c.html#rtn_ezxz">EZXZ</a> and   
-  <a href="edp_c.html#rtn_ezyz">EZYZ</a> options as well as 
-  <a href="edp_c.html#axis">AXIS</a> command
+  <a href="edp_c#rtn_ezxz">EZXZ</a> and   
+  <a href="edp_c#rtn_ezyz">EZYZ</a> options as well as 
+  <a href="edp_c#axis">AXIS</a> command
 <p>
 
   Examples: <br>
@@ -3099,9 +3099,9 @@ atoms.&nbsp; <br>
       coordinate (fx, fy, fz). <br>
 <p>
   See also: 
-  <a href="edp_c.html#sdist">SDISTANCE</a>,
-  <a href="edp_c.html#movecenter">MOVECENTER</a> and
-  <a href="edp_d.html#symmetry">SYMMETRY</a>
+  <a href="edp_c#sdist">SDISTANCE</a>,
+  <a href="edp_c#movecenter">MOVECENTER</a> and
+  <a href="edp_d#symmetry">SYMMETRY</a>
 <p>
   Examples: <br>
   1) Apply the second symmetry operator (see SYMMETRY
@@ -3163,8 +3163,8 @@ to the y-z one.<p>
       RTN  V_ALIGN  <i>vector_id1</i> <i>vector_id2</i> 
 <p>
   See also: the
-  <a href="edp_c.html#rtn_overlay">OVERLAY</a> option and 
-  <a href="edp_c.html#vector">VECTOR</a> command
+  <a href="edp_c#rtn_overlay">OVERLAY</a> option and 
+  <a href="edp_c#vector">VECTOR</a> command
 <p>
   Examples: <br>
   1) align the protein molecule such that its shortest axis 
@@ -3227,12 +3227,12 @@ to the y-z one.<p>
       operator. <br>
 <p>
   See also:
-  <a href="edp_c.html#distance">DISTANCE</a>,
-  <a href="edp_s.html#load">LOAD</a>,
-  <a href="edp_s.html#snayb">SNAYB</a>,
-  <a href="edp_c.html#movecenter">MOVECENTER</a>,
-  <a href="edp_c.html#rtn">RTN</a> and 
-  <a href="edp_d.html#symmetry">SYMMETRY</a>
+  <a href="edp_c#distance">DISTANCE</a>,
+  <a href="edp_s#load">LOAD</a>,
+  <a href="edp_s#snayb">SNAYB</a>,
+  <a href="edp_c#movecenter">MOVECENTER</a>,
+  <a href="edp_c#rtn">RTN</a> and 
+  <a href="edp_d#symmetry">SYMMETRY</a>
 <p>
    Examples: <br>
   1) Calculate the crystal contacts between the molecule A and
@@ -3320,10 +3320,10 @@ to the y-z one.<p>
       recommended. <br>
 <p>
   See also:
-  <a href="edp_c.html#access">ACCESS</a>,
-  <a href="edp_m.html#file">FILE</a>, 
-  <a href="edp_c.html#touch">TOUCH</a> and
-  <a href="edp_c.html#volume">VOLUME</a>
+  <a href="edp_c#access">ACCESS</a>,
+  <a href="edp_m#file">FILE</a>, 
+  <a href="edp_c#touch">TOUCH</a> and
+  <a href="edp_c#volume">VOLUME</a>
 <p>
    Examples: <br>
   1) Generate random probes which mimic the shape of a cavity in
@@ -3377,16 +3377,16 @@ to the y-z one.<p>
  <br> b) -B       -- sort by -B value in a descending order 
  <br> c)  W       -- sort by  W value in an ascending order 
  <br> d) -W       -- sort by -W value in a descending order. 
-		(See also:   <a href="edp_e.html#setw">SETW</a>)
+		(See also:   <a href="edp_e#setw">SETW</a>)
  <br> e) DFRES    -- sort by DFRES definitions (default from
                   <i>edp_data/pdbstd.txt</i>), check the side chain chirality
                   and labelling, and set the status of the okay atoms
-                  to ON. (See also:   <a href="edp_d.html#dfres">DFRES</a>)
+                  to ON. (See also:   <a href="edp_d#dfres">DFRES</a>)
  <br> f) SWAP     -- swap the ON atoms with the atoms in a given
                   group as well as their output order.
-		(See also:   <a href="edp_s.html#swap">SWAP</a>)
+		(See also:   <a href="edp_s#swap">SWAP</a>)
  <br> g) LOAD -- sort by groups in a given loading order. 
-		(See also:   <a href="edp_s.html#group">GROUP</a>)
+		(See also:   <a href="edp_s#group">GROUP</a>)
  <br> h) <i>blank</i> -- set to the original order.
 </blockquote>
   2)  The sort command with options (W,-W,B and -B) will work on ON atoms 
@@ -3465,9 +3465,9 @@ to the y-z one.<p>
       where the result for each residue will be written. <br>
 <p>
   See also:
-  <a href="edp_c.html#avb">AVB</a>,
-  <a href="edp_d.html#dfca">DFCA</a> and
-  <a href="edp_c.html#rmsw">RMSW</a>
+  <a href="edp_c#avb">AVB</a>,
+  <a href="edp_d#dfca">DFCA</a> and
+  <a href="edp_c#rmsw">RMSW</a>
 <p>
    Examples: <br>
   1) Calculate the solvent accessible area of each residue.
@@ -3512,8 +3512,8 @@ to the y-z one.<p>
   The vdw radii of ON atoms are read from the <i>file_name</i> . Default is acc.txt. 
 <p>
   See also:
-  <a href="edp_c.html#shape">SHAPE</a> and
-  <a href="edp_c.html#volume">VOLUME</a>
+  <a href="edp_c#shape">SHAPE</a> and
+  <a href="edp_c#volume">VOLUME</a>
 <p>
    Examples: <br>
   1) Calculate the volume of an open cavity.
@@ -3560,17 +3560,17 @@ to the y-z one.<p>
       VECTOR <i>main_option parameter(s)</i>
 <p>
   Available <i>main_options</i> are<ul>
-<li>  <a href="edp_c.html#vec_by_atom">	BY_ATOM</a>, 
-<li>  <a href="edp_c.html#vec_by_xyz">	BY_XYZ </a>, 
-<li>  <a href="edp_c.html#vec_delete">	DELETE	</a>, 
-<li>  <a href="edp_c.html#vec_list">		LIST	</a>, 
-<li>  <a href="edp_c.html#vec_pv">		PV	</a>, 
-<li>  <a href="edp_c.html#vec_vp">		VP	</a> and 
-<li>  <a href="edp_c.html#vec_vv">		VV	</a>.
+<li>  <a href="edp_c#vec_by_atom">	BY_ATOM</a>, 
+<li>  <a href="edp_c#vec_by_xyz">	BY_XYZ </a>, 
+<li>  <a href="edp_c#vec_delete">	DELETE	</a>, 
+<li>  <a href="edp_c#vec_list">		LIST	</a>, 
+<li>  <a href="edp_c#vec_pv">		PV	</a>, 
+<li>  <a href="edp_c#vec_vp">		VP	</a> and 
+<li>  <a href="edp_c#vec_vv">		VV	</a>.
 </ul>
 <p>
   See also:
-  <a href="edp_g.html#max_vector">maximum number of vectors</a>
+  <a href="edp_g#max_vector">maximum number of vectors</a>
 
 <hr><a name="vec_by_atom">
 <form>
@@ -3754,9 +3754,9 @@ of the end point of the vector.
       The default is the vector length of <i>vector_id</i>
 <p>
   See also:
-  <a href="edp_c.html#axis">AXIS</a>,
-  <a href="edp_c.html#vec_pv">PV</a> and
-  <a href="edp_c.html#vec_vv">VV</a>
+  <a href="edp_c#axis">AXIS</a>,
+  <a href="edp_c#vec_pv">PV</a> and
+  <a href="edp_c#vec_vv">VV</a>
 <p>
    Examples: <br>
   1) Assume we have the rotation matrix in the file <i>rtn_.txt.</i> The
@@ -3814,9 +3814,9 @@ of the end point of the vector.
       between the two vectors. <br>
 <p>
   See also:
-  <a href="edp_c.html#axis">AXIS</a>,
-  <a href="edp_c.html#vec_pv">PV</a> and
-  <a href="edp_c.html#vec_vp">VP</a>
+  <a href="edp_c#axis">AXIS</a>,
+  <a href="edp_c#vec_pv">PV</a> and
+  <a href="edp_c#vec_vp">VP</a>
 <p>
    Examples: <br>
   1) Calculate the angle and shortest distance between helix 93 - 104
@@ -3868,7 +3868,7 @@ of the selected fragment(s).<br>
   first PDB file or previous explicit input. 
 <p>
   See also:
-  <a href="edp_c.html#mw">MW</a>,   
+  <a href="edp_c#mw">MW</a>,   
 <p>
    Examples: <br>
   1) 
@@ -3912,10 +3912,10 @@ of the selected fragment(s).<br>
       and repeating the calculation. <br>
 <p>
   See also:
-  <a href="edp_c.html#shape">SHAPE</a>,
-  <a href="edp_c.html#touch">TOUCH</a>,
-  <a href="edp_c.html#access">ACCESS</a> and
-  <a href="edp_m.html#file">FILE</a>
+  <a href="edp_c#shape">SHAPE</a>,
+  <a href="edp_c#touch">TOUCH</a>,
+  <a href="edp_c#access">ACCESS</a> and
+  <a href="edp_m#file">FILE</a>
 <p>
    Examples: <br>
   1) Calculate the van der Waals volume of the side chain of Leu

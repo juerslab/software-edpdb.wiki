@@ -389,7 +389,7 @@ More general aproaches can be done with the following macros:
       rtn symm 2 0 0 0 mult rtn_.txt rtn_.txt
                                 
 </pre>
-  See also:   <a href="edp_c.html#rtn">RTN</a>
+  See also:   <a href="edp_c#rtn">RTN</a>
 
 <hr><a name="calculate_solvent_accessible_area">
 <form>
@@ -408,7 +408,7 @@ More general aproaches can be done with the following macros:
       access
 </pre>
   See also: 
-  <a href="edp_c.html#access">ACCESS</a>
+  <a href="edp_c#access">ACCESS</a>
 
 <hr><a name="calculate_buried_solvent_accessible_area">
 <form>
@@ -439,7 +439,7 @@ More general aproaches can be done with the following macros:
            ! in the absence of molecule B
 </pre>
   See also: 
-  <a href="edp_c.html#access">ACCESS</a>
+  <a href="edp_c#access">ACCESS</a>
 
 <hr><a name="calculate_distance">
 <form>
@@ -463,10 +463,10 @@ More general aproaches can be done with the following macros:
       distance Natm 0.0 3.5 2
 </pre>
    See also:
-  <a href="edp_s.html#nayb">NAYB</a>,
-  <a href="edp_s.html#naybr">NAYBR</a>,
-  <a href="edp_c.html#sdist">STISTANCE</a> and
-  <a href="edp_c.html#ab">AB</a>
+  <a href="edp_s#nayb">NAYB</a>,
+  <a href="edp_s#naybr">NAYBR</a>,
+  <a href="edp_c#sdist">STISTANCE</a> and
+  <a href="edp_c#ab">AB</a>
 
 <hr><a name="calculate_angle">
 <form>
@@ -501,8 +501,8 @@ oxygen atoms of an amino acid residue and OH is a water molecule.
 	bridge
 </pre>
    See also:
-  <a href="edp_c.html#abc">ABC</a> and
-  <a href="edp_c.html#bridge">BRIDGE</a>
+  <a href="edp_c#abc">ABC</a> and
+  <a href="edp_c#bridge">BRIDGE</a>
 
 <hr><a name="calculate_torsional_angles"> 
 <form>
@@ -533,8 +533,8 @@ oxygen atoms of an amino acid residue and OH is a water molecule.
       quit save
 </pre>
   See also:
-  <a href="edp_c.html#abcd">ABCD</a> command and   
-  <a href="edp_c.html#rtn_abcd">RTN ABCD</a> command.
+  <a href="edp_c#abcd">ABCD</a> command and   
+  <a href="edp_c#rtn_abcd">RTN ABCD</a> command.
 
 <hr><a name="disulfide_bridge_geometry_and_prediction">
 <form>
@@ -695,10 +695,10 @@ quit save
 
 <h2> Standardize the PDB file </h2>
   See also: 
-  <a href="edp_c.html#sort">SORT DFRES</a>,
-  <a href="edp_e.html#seti">SETI</a>,
-  <a href="edp_e.html#setc">SETC</a> and
-  <a href="edp_e.html#permute">PERMUTE</a>
+  <a href="edp_c#sort">SORT DFRES</a>,
+  <a href="edp_e#seti">SETI</a>,
+  <a href="edp_e#setc">SETC</a> and
+  <a href="edp_e#permute">PERMUTE</a>
 
 <hr><a name="sort_the_pdb_file">
 <form>
@@ -724,8 +724,8 @@ quit save
       list
 </pre>
   See also:
-  <a href="edp_c.html#sort">SORT</a> and
-  <a href="edp_e.html#setw">SETW</a>
+  <a href="edp_c#sort">SORT</a> and
+  <a href="edp_e#setw">SETW</a>
 
 <hr><a name="crystallographic_symmetry">
 <form>
@@ -771,9 +771,9 @@ quit save
      rtn file rtn_.txt
 </pre>
   See also: 
-  <a href="edp_d.html#symmetry">SYMMETRY</a>,
-  <a href="edp_c.html#sdist">SDISTANCE</a> and
-  <a href="edp_c.html#movecenter">MOVECENTER</a>
+  <a href="edp_d#symmetry">SYMMETRY</a>,
+  <a href="edp_c#sdist">SDISTANCE</a> and
+  <a href="edp_c#movecenter">MOVECENTER</a>
 
 <hr><a name="rotation_function">
 <form>
@@ -893,7 +893,7 @@ PDB format file.
 </pre>
 <p>
       See also: the macros
-  <a href="edp_mcr.html#fix_hand_edp">fix_hand.edp</a>.
+  <a href="edp_mcr#fix_hand_edp">fix_hand.edp</a>.
 <p>
   2) Change the position of the side chain of residue 164.
 <pre>
@@ -917,11 +917,11 @@ PDB format file.
 <p>
   1) To build a molecule from scratch, 
       See also: the examples in the 
-  <a href="edp_c.html#newxyz">NEWXYZ</a>
+  <a href="edp_c#newxyz">NEWXYZ</a>
   section
 <p>
   2) To build a molecule from pieces of fragments, see 
-  <a href="edp_c.html#rtn_overlay">RTN OVERLAY</a>
+  <a href="edp_c#rtn_overlay">RTN OVERLAY</a>
   command.
 
 <hr><a name="analyze_polar_eulerian_angles">
