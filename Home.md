@@ -28,19 +28,19 @@ Structural biology">
 <p>
     This documentation contains the following sections:
 <ul>
-	<li> [How To ...](edp_h.md)
-	<li> <a href="edp_s.md"> 	Selection/Deselection 	</a>
-	<li> <a href="edp_c.html"> 	Calculation 		</a>
-	<li> <a href="edp_e.html"> 	Editing			</a>
-	<li> <a href="edp_i.html"> 	Input/Output		</a>
-	<li> <a href="edp_ctr.html"> 	Control			</a>
-	<li> <a href="edp_d.html"> 	Definition		</a>
-	<li> <a href="edp_m.html"> 	Miscellaneous		</a>
-	<li> <a href="edp_mcr.html"> 	Macros			</a>
-	<li> <a href="edp_g.html"> 	Glossary		</a>
-	<li> <a href="edp_ind.html"> 	Command index		</a>
-	<li> <a href="edp_t.html"> 	Troubleshooting		</a>
-	<li> <a href="edp_a.html"> 	About the program and downloading</a>
+	<li> <a href="#edp_h"> How To ...]</a>
+	<li> <a href="#edp_s"> 	Selection/Deselection 	</a>
+	<li> <a href="#edp_c"> 	Calculation 		</a>
+	<li> <a href="#edp_e"> 	Editing			</a>
+	<li> <a href="#edp_i"> 	Input/Output		</a>
+	<li> <a href="#edp_ctr"> 	Control			</a>
+	<li> <a href="#edp_d"> 	Definition		</a>
+	<li> <a href="#edp_m"> 	Miscellaneous		</a>
+	<li> <a href="#edp_mcr"> 	Macros			</a>
+	<li> <a href="#edp_g"> 	Glossary		</a>
+	<li> <a href="#edp_ind"> 	Command index		</a>
+	<li> <a href="#edp_t"> 	Troubleshooting		</a>
+	<li> <a href="#edp_a"> 	About the program and downloading</a>
 </ul>
 <p>
    <!--  This following section is written by Danny Smith. -->
