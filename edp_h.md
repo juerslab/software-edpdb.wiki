@@ -15,9 +15,9 @@
 <ul>
 <li>Start EdPDB, and Quit
 	<ul>
-	<li><a href="edp_h.html#start_edpdb">
+	<li><a href="edp_h.md#start_edpdb">
 	   	      Start EdPDB			</a>
-	<li><a href="edp_h.html#abc">
+	<li><a href="edp_h.md#abc">
 	   	      EdPDB 101			</a>
 	<li><a href="#a_quick_check"> 
 		      A quick check			</a>
@@ -56,9 +56,9 @@
 	              Calculate torsional angles	</a>
 	<li><a href="#disulfide_bridge_geometry_and_prediction"> 
 		      Disulfide bridge geometry and prediction</a>
-	<li><a href="edp_h.html#hinge_bending_angle"> 
+	<li><a href="edp_h.md#hinge_bending_angle"> 
                       Hinge bending angle		</a>
-	<li><a href="edp_h.html#compare_solvent"> 
+	<li><a href="edp_h.md#compare_solvent"> 
                       Compare solvent molecules in homologous structures</a>
 	</ul>
 
