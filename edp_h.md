@@ -1,5 +1,5 @@
+## EdPDB: How To ....
 <html>
-<head>  <title>EdPDB: How To ....</title> </head>
 
 <body background="trebuche2.gif">
 <hr><a name="top"><a name="how-to">
