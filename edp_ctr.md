@@ -1,4 +1,4 @@
-<html>
+#
 <head>  <title>EdPDB Control Commands</title> </head>
 
 <BODY background="trebuche2.gif">
@@ -777,4 +777,3 @@ Last modified on <!--webbot bot="Timestamp" S-Type="EDITED" S-Format="%Y-%m-%d" 
 -->
 </font>
 </body>
-</html>
