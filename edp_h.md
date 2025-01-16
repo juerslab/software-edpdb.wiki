@@ -1,8 +1,7 @@
-<a href="start_edpdb"> Start EdPDB			</a>
 <h1> 		How To .... 		</h1>
 <li>Start EdPDB, and Quit
 	<li><a href="#start_edpdb"> Start EdPDB			</a>
-	<li><a href="edp_h.md#abc">
+	<li><a href="#abc">
 	   	      EdPDB 101			</a>
 	<li><a href="#a_quick_check"> 
 		      A quick check			</a>
@@ -16,7 +15,7 @@
 		      List the header of the 1st input PDB file </a>
 	<li><a href="#restart">
                       Restart without quitting		</a>
-	<li><a href="https://github.com/juerslab/software-edpdb/wiki/edp_ctr.md#quit">Quit			</a> 
+	<li><a href="edp_ctr#quit">Quit			</a> 
 	</ul>
 
 <li> Calculate ... 
@@ -31,7 +30,7 @@
 		      Calculate solvent accessible area	</a>
 	<li><a href="#calculate_buried_solvent_accessible_area">
                       Calculate buried solvent accessible area </a>
-	<li>  <a href="edp_c.html#shape">
+	<li>  <a href="edp_c#shape">
 		      Estimate cavity volume		</a>
 	<li><a href="#calculate_distance"> 
 		      Calculate distance		</a>
@@ -41,9 +40,9 @@
 	              Calculate torsional angles	</a>
 	<li><a href="#disulfide_bridge_geometry_and_prediction"> 
 		      Disulfide bridge geometry and prediction</a>
-	<li><a href="edp_h.md#hinge_bending_angle"> 
+	<li><a href="edp_h#hinge_bending_angle"> 
                       Hinge bending angle		</a>
-	<li><a href="edp_h.md#compare_solvent"> 
+	<li><a href="edp_h#compare_solvent"> 
                       Compare solvent molecules in homologous structures</a>
 	</ul>
 
@@ -61,7 +60,7 @@
 	<ul>
 	<li><a href="#crystallographic_symmetry"> 
 		      Crystallographic symmetry		</a>
-	<li><a href="edp_c.html#sdist">
+	<li><a href="edp_c#sdist">
 		      Check the crystal packing		</a>
 	<li><a href="#rotation_function">
 		      Analyze the rotation function result 	</a>
@@ -69,11 +68,11 @@
 
 <li> Others
 	<ul>
-        <li><a href="edp_mcr.html#match1ds_edp"> 
+        <li><a href="edp_mcr#match1ds_edp"> 
                      Sequence alignment </a>,
-	<li><a href="edp_mcr.html#match1d_edp"> 
+	<li><a href="edp_mcr#match1d_edp"> 
 	             Sequence homology based 3D superposition </a>,
-        <li><a href="edp_mcr.html#match3d_edp"> 
+        <li><a href="edp_mcr#match3d_edp"> 
                      Secondary structure based 3D superposition</a>,
 	<li><a href="#model_mutation">
 		      Model mutation			</a>
@@ -120,7 +119,7 @@
       to customize the initial configuration of the program. The default
       file name is edpini.edp, if the qualifier <code>-i</code> is specified.<br>
 <p>
-   See also:  <a href="edp_ctr.html#quit">QUIT</a>
+   See also:  <a href="edp_ctr#quit">QUIT</a>
 <p>
    Examples: <br>
   1) Start EdPDB by reading a PDB file, pdb4lzm.pdb.
@@ -138,7 +137,7 @@
   be labelled as <code>S, T, U</code> and <code>V</code>.
 <p>
   3) Customize EdPDB with a macro called edpini.edp. (See the example in the
-  <a href="edp_d.html#alias">ALIAS</a>
+  <a href="edp_d#alias">ALIAS</a>
   section).
 <pre>
       % edpdb a.pdb -i edpini.edp
@@ -183,13 +182,13 @@
 <p>
     By default, all the characters in an input statement will be
   converted to lower case before being interpreted, unless the
-  environmental parameter <a href="#edp_m.html#setenv_tl">tolower</a> is set to off.
+  environmental parameter <a href="#edp_m#setenv_tl">tolower</a> is set to off.
 <p>
     In an input statement, the text string within a pair of single
   quotation marks (ie. ' ') may be considered as a single parameter.
 <p>
     For more information on the general command syntax, see the
-  <a href="edp_g.html#command_interpretation">command interpretation</a>
+  <a href="edp_g#command_interpretation">command interpretation</a>
   section in the
   glossary category.
 
@@ -237,7 +236,7 @@
       $ edpdb file_a.pdb abcd file_b.pdb efgh
 </pre>
   See also:
-  <a href="edp_i.html#read">READ</a>
+  <a href="edp_i#read">READ</a>
  
 <hr><a name="save_the_intermediate_result">
 <form>
@@ -265,7 +264,7 @@
       file log edpdb.log
 </pre>
   See also: 
-  <a href="edp_m.html#file">FILE</a>
+  <a href="edp_m#file">FILE</a>
 
 <hr><a name="list_the_currently_opened_files"> 
 <form>
@@ -328,7 +327,7 @@
       rtn file rtn_.txt
 </pre>
   See also: 
-    <a href="edp_c.html#rtn">RTN</a>
+    <a href="edp_c#rtn">RTN</a>
 
 <hr><a name="superimpose_two_structures">
 <form>
@@ -352,14 +351,14 @@
       rtn file rtn_.txt
 </pre>
 More general aproaches can be done with the following macros:
-<a href="edp_mcr.html#match1d_edp">match1d.edp</a>,
-<a href="edp_mcr.html#match3d_edp">match3d.edp</a> and
-<a href="edp_mcr.html#matchzn_edp">matchzn.edp</a>.
+<a href="edp_mcr#match1d_edp">match1d.edp</a>,
+<a href="edp_mcr#match3d_edp">match3d.edp</a> and
+<a href="edp_mcr#matchzn_edp">matchzn.edp</a>.
 
 <p>  See also: 
-  <a href="edp_s.html#align3d">ALIGN3D</a>,
-  <a href="edp_c.html#match3d">MATCH3D</a> and
-  <a href="edp_c.html#overlay">OVERLAY</a>.
+  <a href="edp_s#align3d">ALIGN3D</a>,
+  <a href="edp_c#match3d">MATCH3D</a> and
+  <a href="edp_c#overlay">OVERLAY</a>.
 
 <hr><a name="matrix_manipulation">
 <form>
