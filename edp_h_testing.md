@@ -1,9 +1,9 @@
 <a href="start_edpdb"> Start EdPDB			</a>
 # 		How To .... 		
 <li>Start EdPDB, and Quit
+    <ul>
 	<li><a href="#start_edpdb"> Start EdPDB			</a>
-	<li><a href="#abc">
-	   	      EdPDB 101			</a>
+	<li><a href="#abc">EdPDB 101			</a>
 	<li><a href="#a_quick_check"> 
 		      A quick check			</a>
 	<li><a href="#input_multiple_pdb_files">		
