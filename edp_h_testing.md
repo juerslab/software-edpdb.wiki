@@ -15,7 +15,7 @@
 		      List the header of the 1st input PDB file </a>
 	<li><a href="#restart">
                       Restart without quitting		</a>
-	<li><a href="#edp_ctr.md#quit">Quit			</a> 
+	<li><a href="https://github.com/juerslab/software-edpdb/wiki/edp_ctr.md#quit">Quit			</a> 
 	</ul>
 
 <li> Calculate ... 
