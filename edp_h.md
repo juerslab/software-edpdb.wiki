@@ -15,8 +15,7 @@
 <ul>
 <li>Start EdPDB, and Quit
 	<ul>
-	<li><a href="edp_h.md#start_edpdb">
-	   	      Start EdPDB			</a>
+	<li><a href="start_edpdb"> Start EdPDB			</a>
 	<li><a href="edp_h.md#abc">
 	   	      EdPDB 101			</a>
 	<li><a href="#a_quick_check"> 
