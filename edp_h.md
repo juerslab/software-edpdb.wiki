@@ -1,4 +1,3 @@
-#
 <html>
 
 <body background="trebuche2.gif">
