@@ -14,7 +14,7 @@
 
 <h1>       	Control			</h1>
 Available commands:<ul>
-<li>	    <a href="edp_ctr.md#macro_file">	@macro_file	</a>,
+<li>	    <a href="#macro_file">	@macro_file	</a>,
 <li>	    <a href="edp_ctr.md#close">		CLOSE	</a>,
 <li>	    <a href="edp_ctr.md#goto">		GOTO 	</a>,
 <li>	    <a href="edp_ctr.md#if">			IF 	</a>,
