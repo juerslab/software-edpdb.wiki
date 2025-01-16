@@ -1,4 +1,4 @@
-<a href="start_edpdb"> Start EdPDB			</a>
+<a href="#start_edpdb"> Start EdPDB			</a>
 # 		How To .... 		
 <li>Start EdPDB, and Quit
     <ul>
