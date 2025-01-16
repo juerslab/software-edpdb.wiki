@@ -1,6 +1,6 @@
 ## Contents
 
-<a href="start_edpdb"> Start EdPDB</a>
+<a href="#start_edpdb"> Start EdPDB</a>
 gfs  
 gfs  
 gfdsgsgs  
