@@ -14,20 +14,20 @@
 
 <h1>       	Control			</h1>
 Available commands:<ul>
-<li>	    <a href="edp_ctr.html#macro_file">	@macro_file	</a>,
-<li>	    <a href="edp_ctr.html#close">		CLOSE	</a>,
-<li>	    <a href="edp_ctr.html#goto">		GOTO 	</a>,
-<li>	    <a href="edp_ctr.html#if">			IF 	</a>,
-<li>	    <a href="edp_ctr.html#label_statement">	label_statement: <a>,
-<li>	    <a href="edp_ctr.html#mkfile">		MKFILE	</a>,
-<li>	    <a href="edp_ctr.html#parameter">	PARAMETER	</a>,
-<li>	    <a href="edp_ctr.html#pause">		PAUSE	</a>,
-<li>	    <a href="edp_ctr.html#pipe">	pipe 		</a>,
-<li>	    <a href="edp_ctr.html#quit">		QUIT	</a>,
-<li>	    <a href="edp_ctr.html#reset">		RESET	</a>,
-<li>	    <a href="edp_ctr.html#return">		RETURN	</a>,
-<li>	    <a href="edp_ctr.html#rewind">		REWIND	</a> and
-<li>	    <a href="edp_ctr.html#system">		SYSTEM	</a>.
+<li>	    <a href="edp_ctr.md#macro_file">	@macro_file	</a>,
+<li>	    <a href="edp_ctr.md#close">		CLOSE	</a>,
+<li>	    <a href="edp_ctr.md#goto">		GOTO 	</a>,
+<li>	    <a href="edp_ctr.md#if">			IF 	</a>,
+<li>	    <a href="edp_ctr.md#label_statement">	label_statement: <a>,
+<li>	    <a href="edp_ctr.md#mkfile">		MKFILE	</a>,
+<li>	    <a href="edp_ctr.md#parameter">	PARAMETER	</a>,
+<li>	    <a href="edp_ctr.md#pause">		PAUSE	</a>,
+<li>	    <a href="edp_ctr.md#pipe">	pipe 		</a>,
+<li>	    <a href="edp_ctr.md#quit">		QUIT	</a>,
+<li>	    <a href="edp_ctr.md#reset">		RESET	</a>,
+<li>	    <a href="edp_ctr.md#return">		RETURN	</a>,
+<li>	    <a href="edp_ctr.md#rewind">		REWIND	</a> and
+<li>	    <a href="edp_ctr.md#system">		SYSTEM	</a>.
 </ul>
 <p>
       Control commands are used to change the status of either the

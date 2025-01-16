@@ -30,7 +30,7 @@
 		      Calculate solvent accessible area	</a>
 	<li><a href="#calculate_buried_solvent_accessible_area">
                       Calculate buried solvent accessible area </a>
-	<li>  <a href="edp_c.html#shape">
+	<li>  <a href="edp_c.md#shape">
 		      Estimate cavity volume		</a>
 	<li><a href="#calculate_distance"> 
 		      Calculate distance		</a>
