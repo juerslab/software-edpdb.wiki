@@ -27,8 +27,8 @@ Structural biology">
 <p>
     This documentation contains the following sections:
 <ul>
-	<li> <a href="edp_h.html"> 	How To ....		</a>
-	<li> <a href="edp_s.html"> 	Selection/Deselection 	</a>
+	<li> <a href="edp_h.md"> 	How To ....		</a>
+	<li> <a href="edp_s.md"> 	Selection/Deselection 	</a>
 	<li> <a href="edp_c.html"> 	Calculation 		</a>
 	<li> <a href="edp_e.html"> 	Editing			</a>
 	<li> <a href="edp_i.html"> 	Input/Output		</a>
