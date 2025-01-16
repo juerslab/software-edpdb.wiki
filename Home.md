@@ -1,4 +1,5 @@
 Welcome to the software-edpdb wiki!
+[How To ...](edp_h.md)
 <html>
 <head>  
 <META NAME="description" CONTENT="EdPDB is a text based editor for 
