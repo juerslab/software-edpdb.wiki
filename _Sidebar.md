@@ -1,4 +1,4 @@
 * [Home](https://github.com/juerslab/software-edpdb/wiki)
-* [How To...](https://github.com/juerslab/software-edpdb/wiki/edp_h_testing)
+* [How To...](https://github.com/juerslab/software-edpdb/wiki/edp_h)
 * [Selection/Deselection](https://github.com/juerslab/software-edpdb/wiki/edp_s)
 * [Editing](https://github.com/juerslab/software-edpdb/wiki/edp_e)
