@@ -13,7 +13,7 @@
 </a>
 
 <h1> 	About the Program	</h1>
-
+<hr>
 1) This version of EdPDB is available FREE OF CHARGE 
 TO ACADEMIC AND NON-COMMERCIAL USAGES under the condition that the program
 package is used as a whole. Direct contact to the author for a permission is
@@ -777,8 +777,8 @@ Subroutines modified are MMI(MMI, MMIR), DIST(MMIG).<br>
 </a>
 
 <hr>
-&copy X. Cai Zhang All Rights Reserved. <br><br>
+&copy; X. Cai Zhang All Rights Reserved. <br><br>
 Institute of Biophysics, CAS
 email: <A href="mailto:zhangc@ibp.ac.cn">
-   zhangc@omrf.ouhsc.edu </A><br><br>
+   zhangc@ibp.ac.cn </A><br><br>
 
