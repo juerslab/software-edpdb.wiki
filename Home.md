@@ -38,7 +38,7 @@ EdPDB
 	<li> <a href="edp_g"> 	Glossary		</a>
 	<li> <a href="edp_ind"> 	Command index		</a>
 	<li> <a href="edp_t"> 	Troubleshooting		</a>
-	<li> <a href="edp_a"> 	About the program and downloading</a>
+	<li> <a href="edp_a"> 	About the program</a>
 </ul>
 <p>
    <!--  This following section is written by Danny Smith. -->
