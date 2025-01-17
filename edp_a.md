@@ -14,64 +14,20 @@
 
 <h1> 	About the Program	</h1>
 
-1) This <i>06A</i> version of EdPDB is available FREE OF CHARGE 
+1) This version of EdPDB is available FREE OF CHARGE 
 TO ACADEMIC AND NON-COMMERCIAL USAGES under the condition that the program
 package is used as a whole. Direct contact to the author for a permission is
 required before any other usages may take action, including taking codes from
 this package.
 <hr>
-2) The current version of EdPDB, <i>v06a</i>, runs on SGI unix, linux and Window
-PC computers.It is distributed as a tar.gz file, 
-which was created using the following unix command.
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-"tar -zcf edpdb_v999-sgi.tar.gz edpdb"</p>
-Click  <A href="../edpdb_tar/edpdb_v06a-sgi.tar.gz">here</A> to download a 1.2
-MB tar.gz 
-file of the SGI package (<A href="../edpdb_tar/edpdb_v06a-sgi-beta.tar.gz">a beta version</A>).
-After unzipping the file (using "tar -zxf edpdb_v999-sgi.tar.gz"),
-one can find a ReadMe file which describes the installation. 
-Contact the
-<A href="mailto:zhangc@omega.omrf.ouhsc.edu"> author </a>
-to report installation problems. 
-<br><br>
-Click  <A href="../edpdb_tar/edpdb_v06a-linux.tar.gz">here</A> to download a 0.8 MB
-tar.gz 
-file of the Linux package (version 06a) 
-(<A href="../edpdb_tar/edpdb_v06a-linux-beta.tar.gz">a beta version</A>). See <a href='install.txt'> tips </a> on installation. 
-<br><br>   
-Click  <A href="../edpdb_tar/edpdb_v06a-win.rar"
->here</A> to download a 0.5 MB
-rar file of the MS Window package (version 06a). 
-<br><br>   
-Click  <A href="../edpdb_tar/edpdb_v06a-osx.tar.gz"
-title="The code compiles using gcc4.2 (which uses gfortran rather than g77) under OSX 10.4 (Tiger) on either ppc or intel chips." 
->here</A> to download a 1 MB tar.gz 
-file of the Mac OSX</a> package (version 06a) 
-(thanks  Dr. <A href="mailto:juersdh@whitman.edu">Doug Juers</A> for the porting). 
-<br>
-
+2) The version of EdPDB curated in this repository runs on Mac OS. For the linux version of EdPDB, please go [here.][here.](https://github.com/cz-zhao-lab-ibp/edpdb) 
 <hr>
-3) Document tar files of the current and some previous versions of EdPDB:
-<ul> 
-<li><a href="../edpdb_tar/edpdb_v03c-doc.tar.gz">edpdb_v06a</a> (current),
-<li><a href="../edpdb_tar/edpdb_v03c-doc.tar.gz">edpdb_v03c</a>,
-<li><a href="../edpdb_tar/edpdb_v03b-doc.tar.gz">edpdb_v03b</a>,
-<li><a href="../edpdb_tar/edpdb_v03a-doc.tar.gz">edpdb_v03a</a>,
-<li><a href="../edpdb_tar/edpdb_v01b-doc.tar.gz">edpdb_v01b</a>,
-<li><a href="../edpdb_tar/edpdb_v01a-doc.tar.gz">edpdb_v01a</a>,
-<li><a href="../edpdb_tar/edpdb_v00a-doc.tar.gz">edpdb_v00a</a>,
-<li><a href="../edpdb_tar/edpdb_v99b-doc.tar.gz">edpdb_v99b</a>,
-<li><a href="../edpdb_tar/edpdb_v99a-doc.tar.gz">edpdb_v99a</a>, 
-<li><a href="../edpdb_tar/edpdb_v97c-doc.tar.gz">edpdb_v97c</a> and
-<li><a href="../edpdb_tar/edpdb_v97b-doc.tar.gz">edpdb_v97b</a>. </ul>
-
-<hr>  
-4) The reference of EdPDB is <a href="edp_p.html"> 
+3) The reference of EdPDB is <a href="edp_p.html"> 
  	EdPDB: A Multi-Functional Tool for Protein Structure Analysis. 
   </a> (Zhang &amp Matthews (1995). <i>J. Appl. Cryst.</i>).<br>
 
 <hr>
-<a name="knownbugs">5) Improvement, Known Bugs and Fixes</a>
+<a name="knownbugs">4) Improvement, Known Bugs and Fixes</a>
 <p>070502<br>
 Fix a bug in MOVECENTER, which affects the window version and maybe others.</p>
 <p>060525<br>
@@ -821,21 +777,8 @@ Subroutines modified are MMI(MMI, MMIR), DIST(MMIG).<br>
 </a>
 
 <hr>
-<font size="1"> &copy <a href="../homepage.html"> X. Cai Zhang
-</a>. All Rights Reserved. <br><br>
-Crystallography Research Program<br>
-<A href="http://omrf.ouhsc.edu">
-Oklahoma Medical Research Foundation</A><br>
-825, N.E. 13th Street<br>
-Oklahoma City, OK 73104<br>
-U.S.A.<br><br>
-Phone: (405) 271-7402<br>
-email: <A href="mailto:zhangc@omrf.ouhsc.edu">
+&copy X. Cai Zhang All Rights Reserved. <br><br>
+Institute of Biophysics, CAS
+email: <A href="mailto:zhangc@ibp.ac.cn">
    zhangc@omrf.ouhsc.edu </A><br><br>
 
-Last modified on <!--webbot bot="Timestamp" S-Type="EDITED" S-Format="%Y-%m-%d" startspan
--->2003-09-09<!--webbot bot="Timestamp" endspan i-checksum="12556"
--->.
-</font>
-</body>
-</html>
