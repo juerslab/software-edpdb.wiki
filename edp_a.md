@@ -20,7 +20,7 @@ package is used as a whole. Direct contact to the author for a permission is
 required before any other usages may take action, including taking codes from
 this package.
 <hr>
-2) The version of EdPDB curated in this repository runs on Mac OS. For the linux version of EdPDB, please go [here.][here.](https://github.com/cz-zhao-lab-ibp/edpdb) 
+2) The version of EdPDB curated in this repository runs on Mac OS. For the linux version of EdPDB, please go [here.](https://github.com/cz-zhao-lab-ibp/edpdb) 
 <hr>
 3) The reference of EdPDB is <a href="edp_p.html"> 
  	EdPDB: A Multi-Functional Tool for Protein Structure Analysis. 
