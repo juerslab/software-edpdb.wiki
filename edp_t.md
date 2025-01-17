@@ -15,9 +15,9 @@
 <h1>Trouble Shooting</h1>
 The following commands (options) are useful for debugging.
 <blockquote>
-	<a href="edp_m.html#setenv_echo">     ECHO            </a> and
-	<a href="edp_m.html#setenv_vb">       VERBOSE         </a>.
-	<a href="edp_m.html#setenv_maxerr">   MAXERR         </a>.
+	<a href="edp_m#setenv_echo">     ECHO            </a> and
+	<a href="edp_m#setenv_vb">       VERBOSE         </a>.
+	<a href="edp_m#setenv_maxerr">   MAXERR         </a>.
 </blockquote>
 <p>
   The first thing you may try is to set echo option to level 2 and verbose 
@@ -35,7 +35,7 @@ you may need to recompile the program on your own computer. An alternative,
 but dirty fix is to copy all the files (e.g. PDB files and EDP files) 
 that you need to run the programs into your working directory.
 <p> 
-Also see <a href="edp_a.html#knownbugs"> KNOWN BUGS </a>.
+Also see <a href="edp_a#knownbugs"> KNOWN BUGS </a>.
 
 <hr><a name="end">
 <form>

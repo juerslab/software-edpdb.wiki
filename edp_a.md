@@ -1,5 +1,5 @@
 <html>
-<head>  <title> About EdPDB </title> </head>
+<head>  About EdPDB </head>
 
 <BODY background="trebuche2.gif">
 <hr><a name="top"></a><a name="about_edpdb">
