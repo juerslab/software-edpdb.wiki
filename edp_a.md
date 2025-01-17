@@ -1,4 +1,3 @@
-<html>
 <head>  About EdPDB </head>
 
 <BODY background="trebuche2.gif">
