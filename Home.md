@@ -1,5 +1,4 @@
 Welcome to the software-edpdb wiki!
-[How To ...](edp_h.md)
 <html>
 <head>  
 <META NAME="description" CONTENT="EdPDB is a text based editor for 
@@ -7,7 +6,7 @@ protein structure coordinate files of the protein data bank (PDB) format.">
 <META NAME="keywords" CONTENT="free software, PDB editor, EdPDB, 
 Structural biology">
 <META NAME="author" CONTENT="Xuejun Cai Zhang">
-<title>EdPDB </title> 
+EdPDB 
 </head>
 
 <BODY background="trebuche2.gif">
@@ -21,7 +20,7 @@ Structural biology">
 </form>
 </a>
 
-<h1>    Welcome to the website of <i>EdPDB</i> (version <b>22a</b>) ! </h1>
+<h1>    Welcome to the wiki for <i>EdPDB</i> (version <b>22a</b>) ! </h1>
     EdPDB is a program to manipulate and extract information from Brookhaven Protein
   Databank (PDB) format coordinate file(s) of three-dimensional protein 
   structures.

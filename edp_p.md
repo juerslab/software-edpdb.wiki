@@ -1,7 +1,7 @@
 <html>
-<head><title>
+<head>
 	EdPDB:  A Multi-Functional Tool for Protein Structure Analysis
-</title></head>
+</head>
 
 <body background="trebuche2.gif">
 <a name="top">

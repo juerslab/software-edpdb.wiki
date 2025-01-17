@@ -1,5 +1,5 @@
 <html>
-<head>  <title>EdPDB: Definition </title> </head>
+<head>  EdPDB: Definition </head>
 
 <body background="trebuche2.gif">
 <hr><a name="top"><a name="definition">

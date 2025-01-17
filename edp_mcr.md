@@ -1,5 +1,5 @@
 <html>
-<head>  <title>EdPDB: Macros </title> </head>
+<head>  EdPDB: Macros  </head>
 
 <body background="trebuche2.gif">
 <hr><a name="up"></a><a name="macros"> 

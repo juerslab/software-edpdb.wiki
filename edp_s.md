@@ -1,5 +1,5 @@
 <html>
-<head>  <title>EdPDB: Selection/Deselection </title> </head>
+<head>  EdPDB: Selection/Deselection  </head>
 
 <body background="trebuche2.gif">
 <hr><a name="top"></a><a name="selection">

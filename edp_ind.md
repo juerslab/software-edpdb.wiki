@@ -1,5 +1,5 @@
 <html>
-<head>  <title>EdPDB: Index </title> </head>
+<head>  EdPDB: Index </head>
 
 <body background="trebuche2.gif">
 <hr><a name="top"></a><a name="index">

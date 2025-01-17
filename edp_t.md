@@ -1,5 +1,5 @@
 <html>
-<head>  <title>EdPDB: Trouble Shooting </title> </head>
+<head>  EdPDB: Trouble Shooting  </head>
 
 <body background="trebuche2.gif">
 <hr><a name="top"><a name="troubleshooting">

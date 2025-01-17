@@ -1,5 +1,5 @@
 <html>
-<head>  <title>EdPDB: Input/output </title> </head>
+<head>  EdPDB: Input/output </head>
 
 <body background="trebuche2.gif">
 <hr><a name="top"></a><a name="input-output"> 

@@ -1,5 +1,5 @@
 #
-<head>  <title>EdPDB Control Commands</title> </head>
+<head>  EdPDB Control Commands</head>
 
 <BODY background="trebuche2.gif">
 <hr><a name="top"></a><a name="control"> 
