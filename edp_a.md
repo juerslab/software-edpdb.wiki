@@ -1,16 +1,5 @@
 <head>  About EdPDB </head>
 
-<BODY background="trebuche2.gif">
-<hr><a name="top"></a><a name="about_edpdb">
-<form>
-<input type="button" value="back"    onClick="history.go(-1)">
-<input type="button" value="forward" onClick="history.go(1)">
-<input type="button" value="bottom"  onClick='document.location="#end"'>
-<input type="button" value="home"    onClick='document.location="edpdb.html"'>
-<input type="button" value="index"   onClick='document.location="edp_ind.html"'>
-</form>
-</a>
-[here](https://github.com/cz-zhao-lab-ibp/edpdb)
 <h1> 	About the Program	</h1>
 <hr>
 1) This version of EdPDB is available FREE OF CHARGE 
@@ -18,16 +7,21 @@ TO ACADEMIC AND NON-COMMERCIAL USAGES under the condition that the program
 package is used as a whole. Direct contact to the author for a permission is
 required before any other usages may take action, including taking codes from
 this package.
-<hr>
-2) The version of EdPDB curated in this repository runs on Mac OS. For the linux version of EdPDB, please go 
-[here](https://github.com/cz-zhao-lab-ibp/edpdb)
-<hr>
-3) The reference of EdPDB is <a href="edp_p.html"> 
- 	EdPDB: A Multi-Functional Tool for Protein Structure Analysis. 
-  </a> (Zhang & Matthews (1995). <i>J. Appl. Cryst.</i>).<br>
 
 <hr>
-<a name="knownbugs">4) Improvement, Known Bugs and Fixes</a>
+2) The version of EdPDB curated in this repository runs on Mac OS. For the linux version of EdPDB, please go 
+<a href=https://github.com/cz-zhao-lab-ibp/edpdb> here.</a>
+
+<hr>
+<a name="reference">
+3) The reference of EdPDB is <a href="edp_p.html"> 
+ 	EdPDB: A Multi-Functional Tool for Protein Structure Analysis. 
+  </a> (Zhang & Matthews (1995). <i>J. Appl. Cryst.</i>).</a><br>
+
+
+<hr>
+<a name="knownbugs">
+4) Improvement, Known Bugs and Fixes</a>
 <p>070502<br>
 Fix a bug in MOVECENTER, which affects the window version and maybe others.</p>
 <p>060525<br>
