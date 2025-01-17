@@ -14,33 +14,33 @@
 
 <h1>      	Selection/Deselection 	</h1>
 Available commands:
-	<a href="edp_s.html#align3d">	ALIGN3D </a>,
-	<a href="edp_s.html#atom">	ATOM	</a>,
-	<a href="edp_s.html#bfactor">	B	</a>,
-	<a href="edp_s.html#ca">	CA	</a>,
-	<a href="edp_s.html#chain">	CHAIN 	</a>,
-	<a href="edp_s.html#exclude">	EXCLUDE	</a>,
-	<a href="edp_s.html#extract">	EXTRACT	</a>,
-	<a href="edp_s.html#group">	GROUP	</a>,
-	<a href="edp_s.html#include">	INCLUDE	</a>,
-	<a href="edp_s.html#initial">	INITIAL	</a>,
-	<a href="edp_s.html#load">	LOAD	</a>,
-	<a href="edp_s.html#main">	MAIN	</a>,
-	<a href="edp_s.html#match">	MATCH	</a>,
-	<a href="edp_s.html#match1d">	MATCH1D </a>,
-	<a href="edp_s.html#snayb">	SNAYB	</a>,
-	<a href="edp_s.html#snaybr">	SNAYBR	</a>,
-	<a href="edp_s.html#more">	MORE	</a>,
-	<a href="edp_s.html#nayb">	NAYB 	</a>,
-	<a href="edp_s.html#naybr">	NAYBR	</a>,
-	<a href="edp_s.html#pattern">	PATTERN	</a>,
-	<a href="edp_s.html#residue">	RESIDUE	</a>,
-	<a href="edp_s.html#side">	SIDE	</a>,
-	<a href="edp_s.html#swap">	SWAP	</a>,
-	<a href="edp_s.html#text">	TEXT	</a>,
-	<a href="edp_s.html#wfactor">	W	</a>,
-	<a href="edp_s.html#xcoor">	X,Y,Z	</a> and
-	<a href="edp_s.html#zone">	ZONE	</a>.
+	<a href="edp_s#align3d">	ALIGN3D </a>,
+	<a href="edp_s#atom">	ATOM	</a>,
+	<a href="edp_s#bfactor">	B	</a>,
+	<a href="edp_s#ca">	CA	</a>,
+	<a href="edp_s#chain">	CHAIN 	</a>,
+	<a href="edp_s#exclude">	EXCLUDE	</a>,
+	<a href="edp_s#extract">	EXTRACT	</a>,
+	<a href="edp_s#group">	GROUP	</a>,
+	<a href="edp_s#include">	INCLUDE	</a>,
+	<a href="edp_s#initial">	INITIAL	</a>,
+	<a href="edp_s#load">	LOAD	</a>,
+	<a href="edp_s#main">	MAIN	</a>,
+	<a href="edp_s#match">	MATCH	</a>,
+	<a href="edp_s#match1d">	MATCH1D </a>,
+	<a href="edp_s#snayb">	SNAYB	</a>,
+	<a href="edp_s#snaybr">	SNAYBR	</a>,
+	<a href="edp_s#more">	MORE	</a>,
+	<a href="edp_s#nayb">	NAYB 	</a>,
+	<a href="edp_s#naybr">	NAYBR	</a>,
+	<a href="edp_s#pattern">	PATTERN	</a>,
+	<a href="edp_s#residue">	RESIDUE	</a>,
+	<a href="edp_s#side">	SIDE	</a>,
+	<a href="edp_s#swap">	SWAP	</a>,
+	<a href="edp_s#text">	TEXT	</a>,
+	<a href="edp_s#wfactor">	W	</a>,
+	<a href="edp_s#xcoor">	X,Y,Z	</a> and
+	<a href="edp_s#zone">	ZONE	</a>.
 <p>
       Selection/deselection commands define the ON/OFF status of
   the atom records, thereby preparing objects for other EdPDB
@@ -58,14 +58,14 @@ Available commands:
   particular, one has the following:
 <p>      logic <i>or</i>      -- parallel selection statements, using a series of
                       selection command consequently.
-<p>      logic <i>and</i>     -- see <a href="edp_ctr.html#pipe">piping</a> 
+<p>      logic <i>and</i>     -- see <a href="edp_ctr#pipe">piping</a> 
 { ... | ... }.
 <p>      logic <i>not</i>     --   
-		<a href="edp_s.html#exclude">EXCLUDE</a>,
-		<a href="edp_s.html#swap">SWAP</a> commands, and the EXCEPT
+		<a href="edp_s#exclude">EXCLUDE</a>,
+		<a href="edp_s#swap">SWAP</a> commands, and the EXCEPT
                       option in 
-		<a href="edp_s.html#atom">ATOM</a> and
-		<a href="edp_s.html#residue">RESIDUE</a> commands.
+		<a href="edp_s#atom">ATOM</a> and
+		<a href="edp_s#residue">RESIDUE</a> commands.
 
 
 <hr><a name="align3d">
@@ -94,7 +94,7 @@ better in 3D.
       other in 3D from two groups of atoms.
       One group is specified by <i>grp_id1</i>,
       the other (<i>grp_id2</i>) is selected previously and 
-<a href="edp_ctr.html#pipe">piped</a> 
+<a href="edp_ctr#pipe">piped</a> 
       to this command.
       The matched atoms from
       <i>grp_id1</i> are stored in a group sub_<i>grp_id1</i>; 
@@ -120,9 +120,9 @@ better in 3D.
   matched atoms.&nbsp;  
 <p>
   See also:
-  <a href="edp_s.html#extract">EXTRACT</a>,
-  <a href="edp_s.html#match">MATCH</a> and
-  <a href="edp_c.html#match3d">MATCH3D</a>.
+  <a href="edp_s#extract">EXTRACT</a>,
+  <a href="edp_s#match">MATCH</a> and
+  <a href="edp_c#match3d">MATCH3D</a>.
 <p>
     Examples: <br>
   1) The following example calculates the least square rms
@@ -180,8 +180,8 @@ better in 3D.
       SETENV command.  <br>
 <p>
   See also: 
-  <a href="edp_m.html#setenv_wildcard">WILDCARD</a> and
-  <a href="edp_s.html#zone">ZONE</a>
+  <a href="edp_m#setenv_wildcard">WILDCARD</a> and
+  <a href="edp_s#zone">ZONE</a>
 <p>
   Examples:  <br>
   1) List out all the atom names. The number appearing in each pair
@@ -229,8 +229,8 @@ angles.
 
 <p>
   See also:
-  <a href="edp_s.html#wfactor">W</a> and
-  <a href="edp_s.html#xcoor">X,Y and Z</a>
+  <a href="edp_s#wfactor">W</a> and
+  <a href="edp_s#xcoor">X,Y and Z</a>
 <p>
   Examples: <br>
   1) Select atoms of 10.0 &lt;= B &lt; 20.0
@@ -263,8 +263,8 @@ angles.
       CA  <br>
 <p>
   See also:
-  <a href="edp_d.html#dfca">DFCA</a> and
-  <a href="edp_s.html#zone">ZONE</a>
+  <a href="edp_d#dfca">DFCA</a> and
+  <a href="edp_s#zone">ZONE</a>
 <p>
    Examples: <br>
   1) Select Ca atoms in region 1 - 50
@@ -320,7 +320,7 @@ angles.
       may be different from that in the displayed text string. <br>
 <p>
   See also: 
-  <a href="edp_s.html#group">GROUP</a>
+  <a href="edp_s#group">GROUP</a>
 <p>
    Examples: <br>
   1) List all the chain names and the atom numbers in each chain
@@ -370,10 +370,10 @@ angles.
       whatever it was before the current command. <br>
 <p>
   See also:
-  <a href="edp_s.html#include">INCLUDE</a>,
-  <a href="edp_s.html#initial">INITIALIZE</a>,
-  <a href="edp_ctr.html#reset">RESET</a> and
-  <a href="edp_m.html#shdf">SHDF</a>
+  <a href="edp_s#include">INCLUDE</a>,
+  <a href="edp_s#initial">INITIALIZE</a>,
+  <a href="edp_ctr#reset">RESET</a> and
+  <a href="edp_m#shdf">SHDF</a>
 <p>
 
    Examples: <br>
@@ -431,8 +431,8 @@ angles.
   of <i>grp_id1</i>.
 <p>
   See also:
-  <a href="edp_s.html#group">GROUP</a> and
-  <a href="edp_s.html#match">MATCH</a>
+  <a href="edp_s#group">GROUP</a> and
+  <a href="edp_s#match">MATCH</a>
 <p>
     Examples: <br>
   1) In the following example, we are going to superimpose two sets
@@ -505,9 +505,9 @@ angles.
       new group can be defined. <br>
 <p>
   See also:
-  <a href="edp_s.html#load">LOAD</a>,
-  <a href="edp_s.html#swap">SWAP</a> and
-  <a href="edp_g.html#max_gr">maximum number of groups</a>.
+  <a href="edp_s#load">LOAD</a>,
+  <a href="edp_s#swap">SWAP</a> and
+  <a href="edp_g#max_gr">maximum number of groups</a>.
 
 <p>
     Examples: <br>
@@ -562,10 +562,10 @@ angles.
       it was before the current command. <br>
 <p>
   See also:
-  <a href="edp_s.html#exclude">EXCLUDE</a>,
-  <a href="edp_s.html#initial">INITIALIZE</a>,
-  <a href="edp_ctr.html#reset">RESET</a> and
-  <a href="edp_m.html#shdf">SHDF</a>
+  <a href="edp_s#exclude">EXCLUDE</a>,
+  <a href="edp_s#initial">INITIALIZE</a>,
+  <a href="edp_ctr#reset">RESET</a> and
+  <a href="edp_m#shdf">SHDF</a>
 <p>
     Examples: <br>
   1) Set the selection switch to ON
@@ -604,7 +604,7 @@ angles.
   (eg. a coordinate transformation). 
 <p>
   See also:
-  <a href="edp_ctr.html#reset">RESET</a>
+  <a href="edp_ctr#reset">RESET</a>
 <p>
     Examples: <br>
   1) Turn all records OFF.
@@ -649,8 +649,8 @@ angles.
   calculation commands such as DISTANCE.
 <p>
   See also:
-  <a href="edp_c.html#distance">DISTANCE</a> and
-  <a href="edp_s.html#group">GROUP</a>
+  <a href="edp_c#distance">DISTANCE</a> and
+  <a href="edp_s#group">GROUP</a>
 <p>
     Examples: <br>
   1) Calculate the backbone coordinate rms deviation between
@@ -705,8 +705,8 @@ angles.
       MAIN <br>
 <p>
   See also:
-  <a href="edp_d.html#dfmain">DFMAIN</a> and
-  <a href="edp_s.html#zone">ZONE</a>
+  <a href="edp_d#dfmain">DFMAIN</a> and
+  <a href="edp_s#zone">ZONE</a>
 <p>
     Examples: <br>
   1) Select N CA CB C atoms 
@@ -764,9 +764,9 @@ angles.
       Default is (13X,4A1), for selecting atom-names.
 <p>
   See also:
-  <a href="edp_s.html#align3d">ALIGN3D</a>,
-  <a href="edp_s.html#extract">EXTRACT</a> and
-  <a href="edp_s.html#group">GROUP</a>
+  <a href="edp_s#align3d">ALIGN3D</a>,
+  <a href="edp_s#extract">EXTRACT</a> and
+  <a href="edp_s#group">GROUP</a>
 <p>
     Examples: <br>
   1) The following example calculates the least square rms
@@ -779,7 +779,7 @@ angles.
       It is assumed that the atom order in each residue is the same in
   both models, except for the residue 6. If it is not the case, the file
   needs to be standardized (See the command 
-  <a href="edp_c.html#sort">SORT DFRES</a>).
+  <a href="edp_c#sort">SORT DFRES</a>).
 <pre>
       { zone a1 - a162 ;  group wt }
            ! define model A as group wt
@@ -844,7 +844,7 @@ based on sequence homology so that the two structures can be superimposed.
       the file, pdbstd.dat.
       One group is specified by <i>grp_id1</i>,
       the other (<i>grp_id2</i>) is selected previously and 
-<a href="edp_ctr.html#pipe">piped</a> 
+<a href="edp_ctr#pipe">piped</a> 
       to this command.
       The matched atoms from
       <i>grp_id1</i> are stored in a group sub_<i>grp_id1</i>; 
@@ -866,9 +866,9 @@ based on sequence homology so that the two structures can be superimposed.
 score associated with that atom pair.
 <p>
   See also:
-  <a href="edp_s.html#extract">EXTRACT</a>,
-  <a href="edp_s.html#align3d">ALIGN3D</a> and
-  <a href="edp_c.html#match3d">MATCH3D</a>.
+  <a href="edp_s#extract">EXTRACT</a>,
+  <a href="edp_s#align3d">ALIGN3D</a> and
+  <a href="edp_c#match3d">MATCH3D</a>.
 <p>
     Examples: <br>
   1) The following example superimposes two protein structures (A & B)
@@ -920,10 +920,10 @@ score associated with that atom pair.
       operator is included in this calculation. <br>
 <p>
   See also:
-  <a href="edp_c.html#sdist">SDISTANCE</a>,
-  <a href="edp_s.html#snaybr">SNAYBR</a>,
-  <a href="edp_s.html#nayb">NAYB</a> and
-  <a href="edp_s.html#naybr">NAYBR</a>
+  <a href="edp_c#sdist">SDISTANCE</a>,
+  <a href="edp_s#snaybr">SNAYBR</a>,
+  <a href="edp_s#nayb">NAYB</a> and
+  <a href="edp_s#naybr">NAYBR</a>
 <p>
     Examples: <br>
   1) Select atoms that are in 4.0 Å crystal contact with Nd2 atom of
@@ -961,9 +961,9 @@ score associated with that atom pair.
       command. <br>
 <p>
   See also:
-  <a href="edp_s.html#snayb">SNAYB</a>,
-  <a href="edp_c.html#sdist">SDISTANCE</a> and
-  <a href="edp_s.html#naybr">NAYBR</a>
+  <a href="edp_s#snayb">SNAYB</a>,
+  <a href="edp_c#sdist">SDISTANCE</a> and
+  <a href="edp_s#naybr">NAYBR</a>
 <p>
     Examples: <br>
   1) Select atoms that are in 4.0 Å crystal contact with residue 116.
@@ -1073,10 +1073,10 @@ score associated with that atom pair.
   2)  No crystallographic symmetry information is required or used. <br>
 <p>
   See also:
-  <a href="edp_c.html#ab">AB</a>,
-  <a href="edp_c.html#distance">DISTANCE</a>,
-  <a href="edp_s.html#snayb">SNAYB</a> and
-  <a href="edp_s.html#naybr">NAYBR</a>
+  <a href="edp_c#ab">AB</a>,
+  <a href="edp_c#distance">DISTANCE</a>,
+  <a href="edp_s#snayb">SNAYB</a> and
+  <a href="edp_s#naybr">NAYBR</a>
 <p>
     Examples: <br>
   1) Select all polar atoms (ie. oxygen and nitrogen atoms) within
@@ -1113,10 +1113,10 @@ score associated with that atom pair.
       No crystallographic symmetry information is required or used.
 <p>
   See also:
-  <a href="edp_c.html#ab">AB</a>,
-  <a href="edp_c.html#distance">DISTANCE</a>,
-  <a href="edp_s.html#snaybr">SNAYBR</a> and
-  <a href="edp_s.html#nayb">NAYB</a>
+  <a href="edp_c#ab">AB</a>,
+  <a href="edp_c#distance">DISTANCE</a>,
+  <a href="edp_s#snaybr">SNAYBR</a> and
+  <a href="edp_s#nayb">NAYB</a>
 <p>
     Examples: <br>
   1) Select atoms within 4.0 Å shell from residue 11
@@ -1165,7 +1165,7 @@ text string.
       one can use this command to find the position of the a.a. sequence
       'where' in the protein, and to select the five records of the 
       corresponding Ca atoms. '%' is used as a one-letter wild card, which
-      can be changed with the <a href="edp_m.html#setenv_wildcard"> SETENV</a> 
+      can be changed with the <a href="edp_m#setenv_wildcard"> SETENV</a> 
       command.
 <br>
   2)  The <i>postion</i> is an integer. It tells where to look for the 
@@ -1174,8 +1174,8 @@ text string.
       position (15). <br>
 <p>
   See also:
-  <a href="edp_e.html#permute">PERMUTE</a> and
-  <a href="edp_s.html#text">TEXT</a>.
+  <a href="edp_e#permute">PERMUTE</a> and
+  <a href="edp_s#text">TEXT</a>.
 <p>
     Examples: <br>
   1) Find the a.a. sequence 'herewego'.
@@ -1221,8 +1221,8 @@ text string.
       keyword can be used. <br>
 <p>
   See also:
-  <a href="edp_s.html#atom">ATOM</a> and
-  <a href="edp_s.html#zone">ZONE</a>
+  <a href="edp_s#atom">ATOM</a> and
+  <a href="edp_s#zone">ZONE</a>
 <p>
     Examples: <br>
   1) List out all the residue types, and count the number of each
@@ -1270,10 +1270,10 @@ text string.
   2)  Non main chain atoms often include solvent molecules. <br>
 <p>
   See also:
-  <a href="edp_s.html#ca">CA</a>,
-  <a href="edp_d.html#dfmain">DFMAIN</a>,
-  <a href="edp_s.html#main">MAIN</a> and
-  <a href="edp_s.html#zone">ZONE</a>
+  <a href="edp_s#ca">CA</a>,
+  <a href="edp_d#dfmain">DFMAIN</a>,
+  <a href="edp_s#main">MAIN</a> and
+  <a href="edp_s#zone">ZONE</a>
 <p>
     Examples: <br>
   1) Select side chain atoms in zone 1 - 50
@@ -1323,7 +1323,7 @@ text string.
       allowed. <br>
 <p>
   See also: 
-  <a href="edp_c.html#sort">SORT</a>
+  <a href="edp_c#sort">SORT</a>
 <p>
    Examples: <br>
   1) Select all atoms
@@ -1378,9 +1378,9 @@ text string.
      is to search the entire displayed text string.
 <p>
  See also: 
-<a href="edp_e.html#permute">PERMUTE</a> and
-<a href="edp_e.html#sett">SETT</a>
-<a href="edp_e.html#update">UPDATE</a>
+<a href="edp_e#permute">PERMUTE</a> and
+<a href="edp_e#sett">SETT</a>
+<a href="edp_e#update">UPDATE</a>
 <p>
   Examples
  1) select all the records that contain <code>12.345</code>.
@@ -1428,9 +1428,9 @@ angles.
 
 <p>
   See also:
-  <a href="edp_s.html#bfactor">B</a>,
-  <a href="edp_s.html#xcoor">X,Y,Z</a> and
-  <a href="edp_s.html#zone">ZONE</a>
+  <a href="edp_s#bfactor">B</a>,
+  <a href="edp_s#xcoor">X,Y,Z</a> and
+  <a href="edp_s#zone">ZONE</a>
 <p>
     Examples: <br>
   1) Select atoms that have W smaller than 1.0
@@ -1473,8 +1473,8 @@ angles.
 
 <p>
   See also:
-  <a href="edp_s.html#bfactor">B</a> and
-  <a href="edp_s.html#wfactor">W</a>
+  <a href="edp_s#bfactor">B</a> and
+  <a href="edp_s#wfactor">W</a>
 <p>
     Examples: <br>
   1) Select atoms of X larger than 0.0
@@ -1546,8 +1546,8 @@ angles.
       is a shortcut of <code>first - last</code>.
 <p>
   See also:
-  <a href="edp_s.html#group">GROUP</a> and
-  <a href="edp_g.html#subcommand">{subcommand}</a>
+  <a href="edp_s#group">GROUP</a> and
+  <a href="edp_g#subcommand">{subcommand}</a>
 <p>
     Examples: <br>
   1) Select all atoms
