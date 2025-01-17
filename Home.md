@@ -58,8 +58,11 @@ EdPDB
   indicates that the parameters are optional. 
 <p>
     To report bugs, please contact
-   the author at <A href="mailto:zhangc@omrf.ouhsc.edu">
-   zhangc@omrf.ouhsc.edu
+   the author at <A href="mailto:zhangc@ibp.ac.cn">
+   zhangc@ibp.ac.cn
+   
+   To report issues with this repository or issues related to Mac OS, please contact <A href="mailto:juersdh@whitman.edu">
+   juersdh@whitman.edu
    </A>. 
 
  
@@ -75,21 +78,11 @@ EdPDB
 </a>
 
 <hr>
-<font size="1"> &copy <a href="http://omrf.ouhsc.edu/~zhangc/homepage.html"> 
+<font size="1"> &copy; <a href="http://english.ibp.cas.cn/faculty/index_18316.html?json=http://www.ibp.cas.cn/sourcedb_ibp_cas/cn/ibpexport/EN_xsszmZ/202005/t20200519_5582960.json"> 
 X. Cai Zhang
 </a>. All Rights Reserved. <br><br>
-Crystallography Research Program<br>
-<A href="http://omrf.ouhsc.edu">
-Oklahoma Medical Research Foundation</A><br>
-825, N.E. 13th Street<br>
-Oklahoma City, OK 73104<br>
-U.S.A.<br><br>
-Phone: (405) 271-7402<br>
-email: <A href="mailto:zhangc@omrf.ouhsc.edu">
-   zhangc@omrf.ouhsc.edu </A><br><br>
 
-Last modified on <!--webbot bot="Timestamp" S-Type="REGENERATED"
-S-Format="%Y-%m-%d" startspan -->2003-10-06<!--webbot bot="Timestamp" endspan i-checksum="12013" -->
-.</font>
-</body>
-</html>
+email: <A href="mailto:zhangc@ibp.ac.cn">
+   zhangc@ibp.ac.cn </A><br><br>
+
+
