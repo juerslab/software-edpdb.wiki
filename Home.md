@@ -1,4 +1,3 @@
-Welcome to the software-edpdb wiki!
 <html>
 <head>  
 <META NAME="description" CONTENT="EdPDB is a text based editor for 
@@ -20,26 +19,26 @@ EdPDB
 </form>
 </a>
 
-<h1>    Welcome to the wiki for <i>EdPDB</i> (version <b>22a</b>) ! </h1>
+<h1>    Welcome to the Wiki for <i>EdPDB</i> (v <b>22a</b>) ! </h1>
     EdPDB is a program to manipulate and extract information from Brookhaven Protein
   Databank (PDB) format coordinate file(s) of three-dimensional protein 
   structures.
 <p>
     This documentation contains the following sections:
 <ul>
-	<li> <a href="#edp_h"> How To ...]</a>
-	<li> <a href="#edp_s"> 	Selection/Deselection 	</a>
-	<li> <a href="#edp_c"> 	Calculation 		</a>
-	<li> <a href="#edp_e"> 	Editing			</a>
-	<li> <a href="#edp_i"> 	Input/Output		</a>
-	<li> <a href="#edp_ctr"> 	Control			</a>
-	<li> <a href="#edp_d"> 	Definition		</a>
-	<li> <a href="#edp_m"> 	Miscellaneous		</a>
-	<li> <a href="#edp_mcr"> 	Macros			</a>
-	<li> <a href="#edp_g"> 	Glossary		</a>
-	<li> <a href="#edp_ind"> 	Command index		</a>
-	<li> <a href="#edp_t"> 	Troubleshooting		</a>
-	<li> <a href="#edp_a"> 	About the program and downloading</a>
+	<li> <a href="edp_h"> How To ...</a>
+	<li> <a href="edp_s"> 	Selection/Deselection 	</a>
+	<li> <a href="edp_c"> 	Calculation 		</a>
+	<li> <a href="edp_e"> 	Editing			</a>
+	<li> <a href="edp_i"> 	Input/Output		</a>
+	<li> <a href="edp_ctr"> 	Control			</a>
+	<li> <a href="edp_d"> 	Definition		</a>
+	<li> <a href="edp_m"> 	Miscellaneous		</a>
+	<li> <a href="edp_mcr"> 	Macros			</a>
+	<li> <a href="edp_g"> 	Glossary		</a>
+	<li> <a href="edp_ind"> 	Command index		</a>
+	<li> <a href="edp_t"> 	Troubleshooting		</a>
+	<li> <a href="edp_a"> 	About the program and downloading</a>
 </ul>
 <p>
    <!--  This following section is written by Danny Smith. -->
